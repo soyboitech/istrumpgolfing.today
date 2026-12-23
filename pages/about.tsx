@@ -218,7 +218,7 @@ const About = ({
           </h3>
           <ul className={styles.contentList}>
             <li>
-              "I'm going to be working for you. I'm not going to have time to go play golf." (<a href="https://www.politico.com/story/2017/02/trump-obama-golf-235217" target="_blank" rel="noopener noreferrer" className={styles.orangeLink}>Trump, August 2016</a>)
+              "I'm going to be working for you, I'm not going to have time to go play golf." (<a href="https://www.politico.com/story/2017/02/trump-obama-golf-235217" target="_blank" rel="noopener noreferrer" className={styles.orangeLink}>Trump, August 2016</a>)
             </li>
             <li>
               "I would rarely leave the White House because there's so much work to be done." (<a href="https://thehill.com/blogs/in-the-know/245884-trump-i-would-rarely-leave-the-white-house/" target="_blank" rel="noopener noreferrer" className={styles.orangeLink}>Trump, 2015</a>)

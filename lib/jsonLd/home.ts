@@ -142,7 +142,7 @@ export const buildHomeJsonLd = ({
         name: 'Did Trump promise not to golf as president?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: "Yes. In August 2016, Trump said 'I'm going to be working for you. I'm not going to have time to go play golf.' He also said 'I would rarely leave the White House because there's so much work to be done.' He frequently criticized President Obama for golfing, tweeting in 2014: 'Can you believe that, with all of the problems and difficulties facing the U.S., President Obama spent the day playing golf?'",
+          text: "Yes. In August 2016, Trump said 'I'm going to be working for you, I'm not going to have time to go play golf.' He also said 'I would rarely leave the White House because there's so much work to be done.' He frequently criticized President Obama for golfing, tweeting in 2014: 'Can you believe that, with all of the problems and difficulties facing the U.S., President Obama spent the day playing golf?'",
         },
       },
     ],

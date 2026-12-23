@@ -129,7 +129,7 @@ export const TRUMP_PROPERTY_DAYS = {
 
 /** Trump on golf, at a campaign rally in Virginia, August 2016. */
 export const TRUMP_GOLF_PROMISE = {
-  text: 'I’m going to be working for you. I’m not going to have time to go play golf.',
+  text: 'I’m going to be working for you, I’m not going to have time to go play golf.',
   when: 'August 2016',
   source: {
     label: 'Politico',

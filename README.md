@@ -2,7 +2,7 @@
 
 **[istrumpgolfing.today](https://istrumpgolfing.today)** documents the tax dollars spent on President Trump's trips to his own golf clubs and resorts: how often he goes, where he stays, and what it costs the public to get him there and protect him.
 
-> "I'm going to be working for you. I'm not going to have time to go play golf."
+> "I'm going to be working for you, I'm not going to have time to go play golf."
 >
 > Donald Trump, campaign rally in Virginia, August 8, 2016 ([Politico](https://www.politico.com/story/2017/02/trump-obama-golf-235217), [Snopes](https://www.snopes.com/trump-obama-golf/))
 
