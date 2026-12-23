@@ -1,0 +1,3026 @@
+{
+  "2026-12-23": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:29",
+      "departure": null,
+      "hours": null,
+      "visits": 0,
+      "kind": "short",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-12-20": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:20",
+      "departure": "20:53",
+      "hours": 9.1,
+      "visits": 2,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-12-19": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:19",
+      "departure": "15:47",
+      "hours": 6.5,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-12-16": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:14",
+      "departure": "14:05",
+      "hours": 4.9,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-12-13": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "08:46",
+      "departure": "13:57",
+      "hours": 5.2,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-12-05": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "11:09",
+      "departure": "16:45",
+      "hours": 5.6,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-11-29": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "08:21",
+      "departure": "12:16",
+      "hours": 3.9,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": true,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-11-28": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:08",
+      "departure": "13:54",
+      "hours": 4.8,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-11-27": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:23",
+      "departure": "15:14",
+      "hours": 5.9,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-11-26": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:01",
+      "departure": "13:36",
+      "hours": 4.6,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-11-22": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "11:55",
+      "departure": "21:22",
+      "hours": 9.5,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-11-21": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "10:16",
+      "departure": "15:40",
+      "hours": 5.4,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-11-15": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "10:45",
+      "departure": "13:26",
+      "hours": 2.7,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-11-11": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "13:08",
+      "departure": "16:59",
+      "hours": 3.9,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-11-08": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "08:49",
+      "departure": "14:40",
+      "hours": 5.9,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-11-07": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:00",
+      "departure": "14:48",
+      "hours": 5.8,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-10-31": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:23",
+      "departure": "13:41",
+      "hours": 4.3,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-10-24": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "08:59",
+      "departure": "13:08",
+      "hours": 4.2,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-10-18": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:04",
+      "departure": "14:03",
+      "hours": 5,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-10-12": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "09:40",
+      "departure": "14:55",
+      "hours": 5.3,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-10-04": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "10:24",
+      "departure": "13:40",
+      "hours": 3.3,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-10-03": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "09:20",
+      "departure": "14:20",
+      "hours": 5,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-09-20": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "09:30",
+      "departure": "16:35",
+      "hours": 7.1,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-09-18": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "18:18",
+      "departure": "21:07",
+      "hours": 2.8,
+      "visits": 1,
+      "kind": "evening",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-09-13": {
+    "location": "Ireland",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Links and Hotel Ireland, Doonbeg",
+      "arrival": null,
+      "departure": "14:15",
+      "hours": null,
+      "visits": 0,
+      "kind": "stay",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-09-12": {
+    "location": "Ireland",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Links and Hotel Ireland, Doonbeg",
+      "arrival": "10:00",
+      "departure": null,
+      "hours": null,
+      "visits": 0,
+      "kind": "arrival",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-09-07": {
+    "location": "Bedminster, NJ",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": null,
+      "departure": null,
+      "hours": null,
+      "visits": 0,
+      "kind": "stay",
+      "golfLogged": false,
+      "pool": false,
+      "scheduleTimes": false
+    }
+  },
+  "2026-09-06": {
+    "location": "Bedminster, NJ",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": null,
+      "departure": null,
+      "hours": null,
+      "visits": 0,
+      "kind": "stay",
+      "golfLogged": false,
+      "pool": false,
+      "scheduleTimes": false
+    }
+  },
+  "2026-09-05": {
+    "location": "Bedminster, NJ",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": null,
+      "departure": null,
+      "hours": null,
+      "visits": 0,
+      "kind": "stay",
+      "golfLogged": false,
+      "pool": false,
+      "scheduleTimes": false
+    }
+  },
+  "2026-09-04": {
+    "location": "Bedminster, NJ",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": "18:29",
+      "departure": null,
+      "hours": null,
+      "visits": 0,
+      "kind": "arrival",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-08-30": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "10:10",
+      "departure": "15:20",
+      "hours": 5.2,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-08-29": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "10:01",
+      "departure": "20:55",
+      "hours": 10.9,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-08-22": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "09:57",
+      "departure": "16:05",
+      "hours": 6.1,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-08-16": {
+    "location": "Bedminster, NJ",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": null,
+      "departure": "15:40",
+      "hours": null,
+      "visits": 0,
+      "kind": "stay",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-08-15": {
+    "location": "Bedminster, NJ",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": null,
+      "departure": null,
+      "hours": null,
+      "visits": 0,
+      "kind": "stay",
+      "golfLogged": false,
+      "pool": false,
+      "scheduleTimes": false
+    }
+  },
+  "2026-08-14": {
+    "location": "Bedminster, NJ",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": "17:17",
+      "departure": null,
+      "hours": null,
+      "visits": 0,
+      "kind": "arrival",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-08-09": {
+    "location": "Bedminster, NJ",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": null,
+      "departure": null,
+      "hours": null,
+      "visits": 0,
+      "kind": "stay",
+      "golfLogged": false,
+      "pool": false,
+      "scheduleTimes": false
+    }
+  },
+  "2026-08-08": {
+    "location": "Bedminster, NJ",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": null,
+      "departure": null,
+      "hours": null,
+      "visits": 0,
+      "kind": "stay",
+      "golfLogged": false,
+      "pool": false,
+      "scheduleTimes": false
+    }
+  },
+  "2026-08-07": {
+    "location": "Bedminster, NJ",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": "17:56",
+      "departure": null,
+      "hours": null,
+      "visits": 0,
+      "kind": "arrival",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-08-04": {
+    "location": "Los Angeles, CA",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Los Angeles",
+      "arrival": "20:06",
+      "departure": "23:29",
+      "hours": 3.4,
+      "visits": 1,
+      "kind": "evening",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-08-02": {
+    "location": "Bedminster, NJ",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": null,
+      "departure": "16:36",
+      "hours": null,
+      "visits": 0,
+      "kind": "stay",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-08-01": {
+    "location": "Bedminster, NJ",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": null,
+      "departure": null,
+      "hours": null,
+      "visits": 0,
+      "kind": "stay",
+      "golfLogged": false,
+      "pool": false,
+      "scheduleTimes": false
+    }
+  },
+  "2026-07-31": {
+    "location": "Bedminster, NJ",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": "17:05",
+      "departure": null,
+      "hours": null,
+      "visits": 0,
+      "kind": "arrival",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-07-26": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "09:31",
+      "departure": "15:36",
+      "hours": 6.1,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-07-25": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "10:32",
+      "departure": "15:27",
+      "hours": 4.9,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-07-19": {
+    "location": "Bedminster, NJ",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": null,
+      "departure": "13:58",
+      "hours": null,
+      "visits": 0,
+      "kind": "stay",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-07-18": {
+    "location": "Bedminster, NJ",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": null,
+      "departure": null,
+      "hours": null,
+      "visits": 0,
+      "kind": "stay",
+      "golfLogged": false,
+      "pool": false,
+      "scheduleTimes": false
+    }
+  },
+  "2026-07-17": {
+    "location": "Bedminster, NJ",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": "19:15",
+      "departure": null,
+      "hours": null,
+      "visits": 0,
+      "kind": "arrival",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-07-12": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "10:50",
+      "departure": "15:58",
+      "hours": 5.1,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-07-11": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "10:27",
+      "departure": "16:31",
+      "hours": 6.1,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-07-05": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "10:48",
+      "departure": "15:10",
+      "hours": 4.4,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-06-28": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "11:41",
+      "departure": "13:19",
+      "hours": 1.6,
+      "visits": 1,
+      "kind": "short",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-06-27": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "10:18",
+      "departure": "15:09",
+      "hours": 4.9,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-06-13": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "12:04",
+      "departure": null,
+      "hours": null,
+      "visits": 0,
+      "kind": "short",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-06-08": {
+    "location": "Bedminster, NJ",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": null,
+      "departure": null,
+      "hours": null,
+      "visits": 0,
+      "kind": "stay",
+      "golfLogged": false,
+      "pool": false,
+      "scheduleTimes": false
+    }
+  },
+  "2026-06-07": {
+    "location": "Bedminster, NJ",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": null,
+      "departure": null,
+      "hours": null,
+      "visits": 0,
+      "kind": "stay",
+      "golfLogged": false,
+      "pool": false,
+      "scheduleTimes": false
+    }
+  },
+  "2026-06-06": {
+    "location": "Bedminster, NJ",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": null,
+      "departure": null,
+      "hours": null,
+      "visits": 0,
+      "kind": "stay",
+      "golfLogged": false,
+      "pool": false,
+      "scheduleTimes": false
+    }
+  },
+  "2026-06-05": {
+    "location": "Bedminster, NJ",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": "21:00",
+      "departure": null,
+      "hours": null,
+      "visits": 0,
+      "kind": "arrival",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-05-31": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "10:00",
+      "departure": "15:48",
+      "hours": 5.8,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-05-30": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "11:08",
+      "departure": "17:07",
+      "hours": 6,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-05-17": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "12:56",
+      "departure": "16:22",
+      "hours": 3.4,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-05-16": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "11:32",
+      "departure": "18:38",
+      "hours": 7.1,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-05-09": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "14:20",
+      "departure": "17:42",
+      "hours": 3.4,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-05-08": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "19:06",
+      "departure": "21:53",
+      "hours": 2.8,
+      "visits": 1,
+      "kind": "evening",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-05-02": {
+    "location": "Jupiter, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Jupiter",
+      "arrival": "09:22",
+      "departure": "13:26",
+      "hours": 4.1,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-04-18": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "13:33",
+      "departure": "19:11",
+      "hours": 5.6,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-04-11": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "08:51",
+      "departure": "13:46",
+      "hours": 4.9,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-04-05": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "10:02",
+      "departure": "11:40",
+      "hours": 1.6,
+      "visits": 1,
+      "kind": "short",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-03-29": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "08:55",
+      "departure": "14:15",
+      "hours": 5.3,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-03-28": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:02",
+      "departure": "14:24",
+      "hours": 5.4,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-03-22": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:40",
+      "departure": "14:05",
+      "hours": 4.4,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-03-21": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:20",
+      "departure": "15:09",
+      "hours": 5.8,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-03-15": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:21",
+      "departure": "13:55",
+      "hours": 4.6,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-03-14": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "08:45",
+      "departure": "14:37",
+      "hours": 5.9,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-03-08": {
+    "location": "Doral, FL",
+    "url": "https://x.com/patriottakes/status/2030699300792025393",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Doral Miami",
+      "arrival": null,
+      "departure": null,
+      "hours": null,
+      "visits": 0,
+      "kind": "stay",
+      "golfLogged": false,
+      "pool": false,
+      "scheduleTimes": false
+    }
+  },
+  "2026-02-15": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:13",
+      "departure": "20:59",
+      "hours": 8.5,
+      "visits": 2,
+      "kind": "daytime",
+      "golfLogged": true,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-02-14": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:17",
+      "departure": "15:00",
+      "hours": 5.7,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-02-08": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:34",
+      "departure": "21:41",
+      "hours": 10.2,
+      "visits": 2,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-02-07": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:29",
+      "departure": "15:00",
+      "hours": 5.5,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-01-18": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:08",
+      "departure": "14:38",
+      "hours": 5.5,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-01-17": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:25",
+      "departure": "15:04",
+      "hours": 5.7,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-01-11": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:18",
+      "departure": "15:02",
+      "hours": 5.7,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-01-04": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:27",
+      "departure": "16:29",
+      "hours": 7,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-01-02": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "11:03",
+      "departure": "15:46",
+      "hours": 4.7,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-01-01": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:59",
+      "departure": "15:49",
+      "hours": 5.8,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-12-30": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:21",
+      "departure": "14:46",
+      "hours": 5.4,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-12-28": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "18:23",
+      "departure": "19:15",
+      "hours": 0.9,
+      "visits": 1,
+      "kind": "evening",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-12-27": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:21",
+      "departure": "15:43",
+      "hours": 6.4,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-12-26": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:22",
+      "departure": "15:26",
+      "hours": 6.1,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-12-24": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:31",
+      "departure": "14:23",
+      "hours": 4.9,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-12-23": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:19",
+      "departure": "13:36",
+      "hours": 4.3,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-12-22": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "10:15",
+      "departure": "15:08",
+      "hours": 4.9,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-12-21": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:37",
+      "departure": "21:15",
+      "hours": 9.4,
+      "visits": 2,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-12-20": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:44",
+      "departure": "16:19",
+      "hours": 6.6,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-11-30": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:39",
+      "departure": "13:41",
+      "hours": 4,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-11-29": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:41",
+      "departure": "15:03",
+      "hours": 5.4,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-11-28": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "12:28",
+      "departure": "16:01",
+      "hours": 3.6,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-11-27": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:47",
+      "departure": "15:45",
+      "hours": 6,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-11-26": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "08:43",
+      "departure": "15:07",
+      "hours": 6.4,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-11-16": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:13",
+      "departure": "16:15",
+      "hours": 7,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-11-15": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:21",
+      "departure": "15:55",
+      "hours": 6.6,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-11-09": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "08:54",
+      "departure": "12:54",
+      "hours": 4,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-11-08": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "08:44",
+      "departure": "15:17",
+      "hours": 6.6,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-11-01": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:33",
+      "departure": "13:54",
+      "hours": 4.4,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-10-19": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:27",
+      "departure": "15:02",
+      "hours": 5.6,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-10-18": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:15",
+      "departure": "16:52",
+      "hours": 7.6,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-10-11": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "10:06",
+      "departure": "16:23",
+      "hours": 6.3,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-10-04": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "10:33",
+      "departure": "16:32",
+      "hours": 6,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-09-28": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "09:10",
+      "departure": "15:54",
+      "hours": 6.7,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-09-27": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "09:09",
+      "departure": "15:12",
+      "hours": 6.1,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-09-20": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "09:42",
+      "departure": "15:27",
+      "hours": 5.8,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-09-14": {
+    "location": "Bedminster, NJ",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": null,
+      "departure": "18:19",
+      "hours": null,
+      "visits": 0,
+      "kind": "stay",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-09-13": {
+    "location": "Bedminster, NJ",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": null,
+      "departure": null,
+      "hours": null,
+      "visits": 0,
+      "kind": "stay",
+      "golfLogged": true,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-09-12": {
+    "location": "Bedminster, NJ",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": "22:17",
+      "departure": null,
+      "hours": null,
+      "visits": 0,
+      "kind": "arrival",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-09-06": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "09:54",
+      "departure": "15:50",
+      "hours": 5.9,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-09-01": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "09:25",
+      "departure": "15:04",
+      "hours": 5.7,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-08-31": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "10:02",
+      "departure": "16:10",
+      "hours": 6.1,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": true,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-08-30": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "09:18",
+      "departure": "14:32",
+      "hours": 5.2,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-08-24": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "10:14",
+      "departure": "15:35",
+      "hours": 5.4,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-08-23": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "09:39",
+      "departure": "16:21",
+      "hours": 6.7,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-08-17": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "10:17",
+      "departure": "15:31",
+      "hours": 5.2,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-08-16": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "11:51",
+      "departure": "17:27",
+      "hours": 5.6,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": true,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-08-10": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "09:36",
+      "departure": "16:03",
+      "hours": 6.5,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-08-09": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "09:38",
+      "departure": "15:48",
+      "hours": 6.2,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-08-03": {
+    "location": "Bedminster, NJ",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": null,
+      "departure": "19:31",
+      "hours": null,
+      "visits": 0,
+      "kind": "stay",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-08-02": {
+    "location": "Bedminster, NJ",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": null,
+      "departure": null,
+      "hours": null,
+      "visits": 0,
+      "kind": "stay",
+      "golfLogged": false,
+      "pool": false,
+      "scheduleTimes": false
+    }
+  },
+  "2025-08-01": {
+    "location": "Bedminster, NJ",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": "18:23",
+      "departure": null,
+      "hours": null,
+      "visits": 0,
+      "kind": "arrival",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-07-29": {
+    "location": "Scotland",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Links Aberdeen",
+      "arrival": null,
+      "departure": "11:40",
+      "hours": null,
+      "visits": 0,
+      "kind": "stay",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-07-28": {
+    "location": "Scotland",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump Turnberry, Girvan, Scotland",
+      "arrival": null,
+      "departure": "11:16",
+      "hours": null,
+      "visits": 0,
+      "kind": "stay",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-07-27": {
+    "location": "Scotland",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump Turnberry, Girvan, Scotland",
+      "arrival": null,
+      "departure": null,
+      "hours": null,
+      "visits": 0,
+      "kind": "stay",
+      "golfLogged": true,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-07-26": {
+    "location": "Scotland",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump Turnberry, Girvan, Scotland",
+      "arrival": null,
+      "departure": null,
+      "hours": null,
+      "visits": 0,
+      "kind": "stay",
+      "golfLogged": true,
+      "pool": false,
+      "scheduleTimes": false
+    }
+  },
+  "2025-07-25": {
+    "location": "Scotland",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump Turnberry, Girvan, Scotland",
+      "arrival": "16:34",
+      "departure": null,
+      "hours": null,
+      "visits": 0,
+      "kind": "arrival",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-07-20": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "09:30",
+      "departure": "15:22",
+      "hours": 5.9,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-07-19": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "09:11",
+      "departure": "15:43",
+      "hours": 6.5,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-07-13": {
+    "location": "Bedminster, NJ",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": null,
+      "departure": "13:40",
+      "hours": null,
+      "visits": 0,
+      "kind": "stay",
+      "golfLogged": false,
+      "pool": false,
+      "scheduleTimes": true
+    }
+  },
+  "2025-07-12": {
+    "location": "Bedminster, NJ",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": null,
+      "departure": null,
+      "hours": null,
+      "visits": 0,
+      "kind": "stay",
+      "golfLogged": false,
+      "pool": false,
+      "scheduleTimes": false
+    }
+  },
+  "2025-07-11": {
+    "location": "Bedminster, NJ",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": "21:05",
+      "departure": null,
+      "hours": null,
+      "visits": 0,
+      "kind": "arrival",
+      "golfLogged": false,
+      "pool": false,
+      "scheduleTimes": true
+    }
+  },
+  "2025-07-06": {
+    "location": "Bedminster, NJ",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": null,
+      "departure": "17:11",
+      "hours": null,
+      "visits": 0,
+      "kind": "stay",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-07-05": {
+    "location": "Bedminster, NJ",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": null,
+      "departure": null,
+      "hours": null,
+      "visits": 0,
+      "kind": "stay",
+      "golfLogged": false,
+      "pool": false,
+      "scheduleTimes": false
+    }
+  },
+  "2025-07-04": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "10:45",
+      "departure": "14:54",
+      "hours": 4.2,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-06-29": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "10:02",
+      "departure": "14:30",
+      "hours": 4.5,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-06-28": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "09:37",
+      "departure": "15:05",
+      "hours": 5.5,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": true,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-06-21": {
+    "location": "Bedminster, NJ",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": null,
+      "departure": "16:20",
+      "hours": null,
+      "visits": 0,
+      "kind": "stay",
+      "golfLogged": false,
+      "pool": false,
+      "scheduleTimes": true
+    }
+  },
+  "2025-06-20": {
+    "location": "Bedminster, NJ",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": "15:51",
+      "departure": null,
+      "hours": null,
+      "visits": 0,
+      "kind": "arrival",
+      "golfLogged": false,
+      "pool": false,
+      "scheduleTimes": true
+    }
+  },
+  "2025-06-08": {
+    "location": "Bedminster, NJ",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": null,
+      "departure": "15:45",
+      "hours": null,
+      "visits": 0,
+      "kind": "stay",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": true
+    }
+  },
+  "2025-06-07": {
+    "location": "Bedminster, NJ",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": null,
+      "departure": "20:45",
+      "hours": null,
+      "visits": 0,
+      "kind": "stay",
+      "golfLogged": false,
+      "pool": false,
+      "scheduleTimes": true
+    }
+  },
+  "2025-06-06": {
+    "location": "Bedminster, NJ",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": "18:26",
+      "departure": null,
+      "hours": null,
+      "visits": 0,
+      "kind": "arrival",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-06-01": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "09:24",
+      "departure": "16:50",
+      "hours": 7.4,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": true,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-05-31": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "10:01",
+      "departure": "15:22",
+      "hours": 5.4,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-05-26": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "12:40",
+      "departure": "17:00",
+      "hours": 4.3,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": false,
+      "scheduleTimes": true
+    }
+  },
+  "2025-05-25": {
+    "location": "Bedminster, NJ",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": null,
+      "departure": "17:00",
+      "hours": null,
+      "visits": 0,
+      "kind": "stay",
+      "golfLogged": false,
+      "pool": false,
+      "scheduleTimes": true
+    }
+  },
+  "2025-05-24": {
+    "location": "Bedminster, NJ",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": "11:45",
+      "departure": null,
+      "hours": null,
+      "visits": 0,
+      "kind": "stay",
+      "golfLogged": false,
+      "pool": false,
+      "scheduleTimes": true
+    }
+  },
+  "2025-05-23": {
+    "location": "Bedminster, NJ",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": "16:30",
+      "departure": null,
+      "hours": null,
+      "visits": 0,
+      "kind": "arrival",
+      "golfLogged": false,
+      "pool": false,
+      "scheduleTimes": true
+    }
+  },
+  "2025-05-22": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "18:55",
+      "departure": "20:25",
+      "hours": 1.5,
+      "visits": 1,
+      "kind": "evening",
+      "golfLogged": false,
+      "pool": false,
+      "scheduleTimes": true
+    }
+  },
+  "2025-05-18": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "10:07",
+      "departure": "15:32",
+      "hours": 5.4,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-05-10": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "09:38",
+      "departure": "15:20",
+      "hours": 5.7,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-05-05": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "19:10",
+      "departure": "21:20",
+      "hours": 2.2,
+      "visits": 1,
+      "kind": "evening",
+      "golfLogged": false,
+      "pool": false,
+      "scheduleTimes": true
+    }
+  },
+  "2025-05-04": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "10:33",
+      "departure": "15:10",
+      "hours": 4.6,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-05-03": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:43",
+      "departure": "15:45",
+      "hours": 6,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-05-02": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:43",
+      "departure": "14:49",
+      "hours": 5.1,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-04-27": {
+    "location": "Bedminster, NJ",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": null,
+      "departure": "17:00",
+      "hours": null,
+      "visits": 0,
+      "kind": "stay",
+      "golfLogged": false,
+      "pool": false,
+      "scheduleTimes": true
+    }
+  },
+  "2025-04-26": {
+    "location": "Bedminster, NJ",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": "17:40",
+      "departure": null,
+      "hours": null,
+      "visits": 0,
+      "kind": "arrival",
+      "golfLogged": false,
+      "pool": false,
+      "scheduleTimes": true
+    }
+  },
+  "2025-04-24": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "19:25",
+      "departure": "21:05",
+      "hours": 1.7,
+      "visits": 1,
+      "kind": "evening",
+      "golfLogged": false,
+      "pool": false,
+      "scheduleTimes": true
+    }
+  },
+  "2025-04-20": {
+    "location": "Washington, DC",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "11:38",
+      "departure": "15:49",
+      "hours": 4.2,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-04-19": {
+    "location": "Washington, DC",
+    "url": "https://youtu.be/l40AbwlzsWE",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "09:54",
+      "departure": "16:14",
+      "hours": 6.3,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-04-13": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "10:34",
+      "departure": null,
+      "hours": null,
+      "visits": 0,
+      "kind": "short",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-04-12": {
+    "location": "West Palm Beach, FL",
+    "url": "https://www.yahoo.com/news/trump-arrives-round-golf-trump-161622589.html",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "08:58",
+      "departure": "15:07",
+      "hours": 6.2,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-04-06": {
+    "location": "Jupiter, FL",
+    "url": "https://thehill.com/homenews/administration/5234982-trump-golfing-video-truth/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Jupiter",
+      "arrival": "08:14",
+      "departure": "12:23",
+      "hours": 4.2,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-04-05": {
+    "location": "Jupiter, FL",
+    "url": "https://www.newsweek.com/donald-trump-golf-win-announcement-sparks-backlash-tariff-fallout-2055892",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Jupiter",
+      "arrival": "08:35",
+      "departure": "12:21",
+      "hours": 3.8,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-04-04": {
+    "location": "West Palm Beach, FL",
+    "url": "https://apnews.com/article/donald-trump-tariffs-golf-813c7a300021445636f63fddbfd38c83",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:45",
+      "departure": "15:28",
+      "hours": 5.7,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-03-30": {
+    "location": "West Palm Beach, FL",
+    "url": "https://apnews.com/article/donald-trump-tariffs-golf-813c7a300021445636f63fddbfd38c83",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "08:59",
+      "departure": "14:31",
+      "hours": 5.5,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-03-29": {
+    "location": "West Palm Beach, FL",
+    "url": "https://www.instagram.com/lindseygrahamsc/p/DHzDPcXtL0_/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:17",
+      "departure": "15:50",
+      "hours": 6.6,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": true,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-03-22": {
+    "location": "Bedminster, NJ",
+    "url": "https://www.motherjones.com/politics/2025/03/while-washington-dc-burns-trump-golfs/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": null,
+      "departure": "17:45",
+      "hours": null,
+      "visits": 0,
+      "kind": "stay",
+      "golfLogged": false,
+      "pool": false,
+      "scheduleTimes": true
+    }
+  },
+  "2025-03-21": {
+    "location": "Bedminster, NJ",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Golf Club Bedminster",
+      "arrival": "18:30",
+      "departure": null,
+      "hours": null,
+      "visits": 0,
+      "kind": "arrival",
+      "golfLogged": false,
+      "pool": false,
+      "scheduleTimes": true
+    }
+  },
+  "2025-03-16": {
+    "location": "West Palm Beach, FL",
+    "url": "https://www.newsweek.com/trump-touts-great-honor-winning-tournament-his-own-golf-course-2045666",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "08:38",
+      "departure": "21:15",
+      "hours": 7.6,
+      "visits": 2,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": true
+    }
+  },
+  "2025-03-15": {
+    "location": "West Palm Beach, FL",
+    "url": "https://www.newsweek.com/trump-touts-great-honor-winning-tournament-his-own-golf-course-2045666",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "08:21",
+      "departure": "14:29",
+      "hours": 6.1,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-03-09": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "08:44",
+      "departure": "14:41",
+      "hours": 6,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-03-08": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "08:17",
+      "departure": "13:23",
+      "hours": 5.1,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-03-02": {
+    "location": "West Palm Beach, FL",
+    "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-playing-golf-florida-cost-b2711532.html",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:00",
+      "departure": "14:35",
+      "hours": 5.6,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-03-01": {
+    "location": "West Palm Beach, FL",
+    "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-playing-golf-florida-cost-b2711532.html",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:10",
+      "departure": "15:32",
+      "hours": 6.4,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-02-19": {
+    "location": "Doral, FL",
+    "url": "https://www.washingtonpost.com/opinions/2025/02/20/trump-second-term-golfing-resorts/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Doral Miami",
+      "arrival": "09:25",
+      "departure": "16:00",
+      "hours": 6.6,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": false,
+      "scheduleTimes": true
+    }
+  },
+  "2025-02-18": {
+    "location": "West Palm Beach, FL",
+    "url": "https://www.washingtonpost.com/opinions/2025/02/20/trump-second-term-golfing-resorts/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:47",
+      "departure": "13:39",
+      "hours": 3.9,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-02-17": {
+    "location": "West Palm Beach, FL",
+    "url": "https://www.washingtonpost.com/opinions/2025/02/20/trump-second-term-golfing-resorts/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:30",
+      "departure": "15:13",
+      "hours": 5.7,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-02-15": {
+    "location": "West Palm Beach, FL",
+    "url": "https://www.washingtonpost.com/opinions/2025/02/20/trump-second-term-golfing-resorts/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "11:44",
+      "departure": "16:45",
+      "hours": 5,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-02-09": {
+    "location": "West Palm Beach, FL",
+    "url": "https://www.washingtonpost.com/opinions/2025/02/20/trump-second-term-golfing-resorts/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "08:36",
+      "departure": "12:30",
+      "hours": 3.9,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": true,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-02-08": {
+    "location": "West Palm Beach, FL",
+    "url": "https://www.washingtonpost.com/opinions/2025/02/20/trump-second-term-golfing-resorts/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:21",
+      "departure": "13:40",
+      "hours": 4.3,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-02-02": {
+    "location": "West Palm Beach, FL",
+    "url": "https://www.washingtonpost.com/opinions/2025/02/20/trump-second-term-golfing-resorts/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:10",
+      "departure": "14:16",
+      "hours": 5.1,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-02-01": {
+    "location": "West Palm Beach, FL",
+    "url": "https://www.washingtonpost.com/opinions/2025/02/20/trump-second-term-golfing-resorts/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:34",
+      "departure": "15:04",
+      "hours": 5.5,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2025-01-26": {
+    "location": "Doral, FL",
+    "url": "https://www.washingtonpost.com/opinions/2025/02/20/trump-second-term-golfing-resorts/",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump National Doral Miami",
+      "arrival": null,
+      "departure": null,
+      "hours": null,
+      "visits": 0,
+      "kind": "stay",
+      "golfLogged": false,
+      "pool": false,
+      "scheduleTimes": false
+    }
+  }
+}

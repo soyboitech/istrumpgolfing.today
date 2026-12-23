@@ -1,0 +1,59 @@
+# Cloudflare Pages _headers: sets browser-side Cache-Control so Lighthouse
+# "Use efficient cache lifetimes" passes. Cloudflare's edge cache is a
+# separate layer; these headers are sent to the client.
+
+# Hashed Next.js build output (JS chunks, CSS, self-hosted fonts) — safe to
+# cache forever. Filename changes on every deploy.
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Optimized image variants (sad-opt-180.WEBP, etc.). Filenames are stable
+# across deploys, so use a week with stale-while-revalidate instead of
+# immutable, to let replacements propagate.
+/files/nextImageExportOptimizer/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
+
+# Favicons & static icons — rarely change.
+/files/fav/*
+  Cache-Control: public, max-age=2592000
+/files/icons/*
+  Cache-Control: public, max-age=2592000
+
+# Original source images (golf.webp, og-*.jpg, etc.).
+/files/*.webp
+  Cache-Control: public, max-age=604800
+/files/*.jpg
+  Cache-Control: public, max-age=604800
+/files/*.png
+  Cache-Control: public, max-age=604800
+/files/*.svg
+  Cache-Control: public, max-age=2592000
+
+# Sitemap & robots — refresh daily.
+/sitemap.xml
+  Cache-Control: public, max-age=86400
+/robots.txt
+  Cache-Control: public, max-age=86400
+
+# Embed widget consumes this via fetch from other origins; keep short cache
+# and permit CORS.
+/stats.json
+  Cache-Control: public, max-age=300, s-maxage=300
+  Access-Control-Allow-Origin: *
+
+# HTML pages — always revalidate so a new deploy is picked up instantly.
+/
+  Cache-Control: public, max-age=0, must-revalidate
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+# Security hardening for every response.
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+# Allow external sites to fetch the stats for the embed widget
+/stats.json
+  Access-Control-Allow-Origin: *
+  Access-Control-Allow-Methods: GET, OPTIONS

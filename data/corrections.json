@@ -1,0 +1,708 @@
+[
+  {
+    "changed": "2026-12-06",
+    "date": "2026-10-11",
+    "action": "removed",
+    "from": "Washington, DC",
+    "reason": "the calendar does not show him at a golf venue: no pool report, timed arrival or departure, or night there"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2026-10-04",
+    "action": "relabelled",
+    "from": "Bedminster, NJ",
+    "to": "Washington, DC",
+    "reason": "calendar logs Trump National Golf Club Washington DC"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2026-08-29",
+    "action": "relabelled",
+    "from": "Bedminster, NJ",
+    "to": "Washington, DC",
+    "reason": "calendar logs Trump National Golf Club Washington DC"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2026-08-04",
+    "action": "relabelled",
+    "from": "Washington, DC",
+    "to": "Los Angeles, CA",
+    "reason": "calendar logs Trump National Golf Club Los Angeles"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2026-07-26",
+    "action": "relabelled",
+    "from": "Bedminster, NJ",
+    "to": "Washington, DC",
+    "reason": "calendar logs Trump National Golf Club Washington DC"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2026-07-25",
+    "action": "relabelled",
+    "from": "Bedminster, NJ",
+    "to": "Washington, DC",
+    "reason": "calendar logs Trump National Golf Club Washington DC"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2026-04-05",
+    "action": "added",
+    "to": "Washington, DC",
+    "reason": "calendar logs Trump National Golf Club Washington DC"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2026-03-29",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2026-03-28",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2026-03-22",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2026-03-21",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2026-03-14",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2026-03-08",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "Doral, FL",
+    "reason": "hand correction: the calendar logs Trump National Doral Miami"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2026-02-15",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2026-02-14",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2026-02-08",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2026-02-07",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2026-01-18",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2026-01-17",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2026-01-11",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2026-01-04",
+    "action": "relabelled",
+    "from": "Washington, DC",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2026-01-02",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2026-01-01",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-12-30",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-12-27",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-12-26",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-12-24",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-12-23",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-12-22",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-12-21",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-12-20",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-11-30",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-11-29",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-11-28",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-11-27",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-11-26",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-11-16",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-11-15",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-11-09",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-11-08",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-11-01",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-10-19",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-10-18",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-06-20",
+    "action": "relabelled",
+    "from": "Washington, DC",
+    "to": "Bedminster, NJ",
+    "reason": "calendar logs Trump National Golf Club Bedminster"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-05-04",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-05-03",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-05-02",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-04-13",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-04-12",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "hand correction: the calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-04-06",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "Jupiter, FL",
+    "reason": "hand correction: the calendar logs Trump National Golf Club Jupiter"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-04-05",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "Jupiter, FL",
+    "reason": "hand correction: the calendar logs Trump National Golf Club Jupiter"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-04-04",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "hand correction: the calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-03-30",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "hand correction: the calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-03-29",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "hand correction: the calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-03-16",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "hand correction: the calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-03-15",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "hand correction: the calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-03-09",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-03-08",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-03-02",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "hand correction: the calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-03-01",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "hand correction: the calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-02-19",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "Doral, FL",
+    "reason": "hand correction: the calendar logs Trump National Doral Miami"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-02-18",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "hand correction: the calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-02-17",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "hand correction: the calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-02-15",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "hand correction: the calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-02-09",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "hand correction: the calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-02-08",
+    "action": "relabelled",
+    "from": "Washington, DC",
+    "to": "West Palm Beach, FL",
+    "reason": "hand correction: the calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-02-02",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "hand correction: the calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-02-01",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "West Palm Beach, FL",
+    "reason": "hand correction: the calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-12-06",
+    "date": "2025-01-26",
+    "action": "relabelled",
+    "from": "Mar-a-Lago",
+    "to": "Doral, FL",
+    "reason": "hand correction: the calendar logs Trump National Doral Miami"
+  },
+  {
+    "changed": "2026-06-09",
+    "date": "2026-06-09",
+    "action": "removed",
+    "from": "Bedminster, NJ",
+    "reason": "added the day before from the calendar's forecast; the calendar shows him at the White House that day"
+  },
+  {
+    "changed": "2026-05-23",
+    "date": "2026-05-23",
+    "action": "removed",
+    "from": "Bedminster, NJ",
+    "reason": "added the day before from the calendar's forecast; the calendar shows him at the White House that day"
+  },
+  {
+    "changed": "2026-04-20",
+    "date": "2026-03-15",
+    "action": "added",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-04-20",
+    "date": "2025-12-28",
+    "action": "added",
+    "to": "West Palm Beach, FL",
+    "reason": "calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-04-20",
+    "date": "2025-09-12",
+    "action": "added",
+    "to": "Bedminster, NJ",
+    "reason": "calendar logs Trump National Golf Club Bedminster"
+  },
+  {
+    "changed": "2026-04-20",
+    "date": "2025-08-01",
+    "action": "added",
+    "to": "Bedminster, NJ",
+    "reason": "calendar logs Trump National Golf Club Bedminster"
+  },
+  {
+    "changed": "2026-04-20",
+    "date": "2025-07-11",
+    "action": "added",
+    "to": "Bedminster, NJ",
+    "reason": "calendar logs Trump National Golf Club Bedminster"
+  },
+  {
+    "changed": "2026-04-20",
+    "date": "2025-06-06",
+    "action": "added",
+    "to": "Bedminster, NJ",
+    "reason": "calendar logs Trump National Golf Club Bedminster"
+  },
+  {
+    "changed": "2026-04-20",
+    "date": "2025-05-23",
+    "action": "added",
+    "to": "Bedminster, NJ",
+    "reason": "calendar logs Trump National Golf Club Bedminster"
+  },
+  {
+    "changed": "2026-04-20",
+    "date": "2025-05-22",
+    "action": "added",
+    "to": "Washington, DC",
+    "reason": "calendar logs Trump National Golf Club Washington DC"
+  },
+  {
+    "changed": "2026-04-20",
+    "date": "2025-05-05",
+    "action": "added",
+    "to": "Washington, DC",
+    "reason": "calendar logs Trump National Golf Club Washington DC"
+  },
+  {
+    "changed": "2026-04-20",
+    "date": "2025-04-26",
+    "action": "added",
+    "to": "Bedminster, NJ",
+    "reason": "calendar logs Trump National Golf Club Bedminster"
+  },
+  {
+    "changed": "2026-04-20",
+    "date": "2025-04-24",
+    "action": "added",
+    "to": "Washington, DC",
+    "reason": "calendar logs Trump National Golf Club Washington DC"
+  },
+  {
+    "changed": "2026-04-20",
+    "date": "2025-03-21",
+    "action": "added",
+    "to": "Bedminster, NJ",
+    "reason": "calendar logs Trump National Golf Club Bedminster"
+  },
+  {
+    "changed": "2026-04-19",
+    "date": "2026-04-11",
+    "action": "added",
+    "to": "Washington, DC",
+    "reason": "calendar logs Trump National Golf Club Washington DC"
+  },
+  {
+    "changed": "2026-03-29",
+    "date": "2026-03-21",
+    "action": "added",
+    "to": "Mar-a-Lago",
+    "reason": "added by hand: the calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-03-29",
+    "date": "2026-03-14",
+    "action": "added",
+    "to": "Mar-a-Lago",
+    "reason": "added by hand: the calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-03-29",
+    "date": "2026-02-15",
+    "action": "added",
+    "to": "Mar-a-Lago",
+    "reason": "added by hand: the calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-03-29",
+    "date": "2026-02-14",
+    "action": "added",
+    "to": "Mar-a-Lago",
+    "reason": "added by hand: the calendar logs Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-03-12",
+    "date": "2025-04-13",
+    "action": "relabelled",
+    "from": "West Palm Beach, FL",
+    "to": "Mar-a-Lago",
+    "reason": "hand edit to the label then used for Trump International Golf Club West Palm Beach"
+  },
+  {
+    "changed": "2026-03-12",
+    "date": "2025-01-26",
+    "action": "relabelled",
+    "from": "Doral, FL",
+    "to": "Mar-a-Lago",
+    "reason": "hand edit, reversed on December 6, 2026 because the calendar logs Trump National Doral Miami"
+  },
+  {
+    "changed": "2026-02-12",
+    "date": "2025-04-03",
+    "action": "removed",
+    "from": "Washington, DC",
+    "reason": "hand correction: the calendar does not show him at Trump National Golf Club Washington DC; he flew to Florida that afternoon"
+  }
+]

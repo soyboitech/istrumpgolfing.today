@@ -1,0 +1,117 @@
+/* styles/embedCallout.module.css
+ * Homepage CTA promoting the iframe embed. Placed near the share buttons —
+ * same conceptual category (distribution/redistribution). */
+
+.section {
+  margin: 2.5rem auto 0;
+  padding: 1.5rem;
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border-soft);
+  border-radius: var(--radius-lg);
+  max-width: 720px;
+}
+
+.heading {
+  font-family: var(--font-merriweather);
+  font-size: 1.35rem;
+  font-weight: 900;
+  color: var(--color-text-white);
+  margin: 0 0 0.4rem;
+  letter-spacing: -0.5px;
+}
+
+.subhead {
+  color: var(--color-text-gray);
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin: 0 0 1rem;
+}
+
+.codeRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 8px;
+  margin-bottom: 1rem;
+}
+
+.code {
+  flex: 1 1 320px;
+  background: #0a0a0a;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 10px 12px;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: #a5d6ff;
+  overflow-x: auto;
+  white-space: pre;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.copyButton {
+  background: var(--color-primary-orange);
+  color: #000;
+  border: none;
+  padding: 8px 16px;
+  border-radius: var(--radius-md);
+  font-weight: 700;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: opacity 0.15s ease, background-color 0.15s ease;
+  white-space: nowrap;
+  flex: 0 0 auto;
+}
+
+.copyButton:hover {
+  opacity: 0.9;
+}
+
+.copyButton[data-status='copied'] {
+  background: var(--color-status-live);
+  color: #000;
+}
+
+.previewLabel {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  margin: 0 0 0.5rem;
+}
+
+.previewWrap {
+  display: flex;
+  justify-content: center;
+}
+
+.preview {
+  border: 0;
+  border-radius: var(--radius-md);
+  max-width: 100%;
+  box-shadow: var(--shadow-card);
+}
+
+.morelink {
+  display: inline-block;
+  margin-top: 0.85rem;
+  color: var(--color-primary-orange);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.morelink:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  .section {
+    padding: 1.1rem;
+  }
+  .heading {
+    font-size: 1.15rem;
+  }
+}

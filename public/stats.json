@@ -1,0 +1,417 @@
+{
+  "termStart": "2025-01-20",
+  "currentDate": "2026-12-23",
+  "isGolfingToday": true,
+  "today": {
+    "location": "West Palm Beach, FL",
+    "venue": "Trump International Golf Club West Palm Beach",
+    "arrival": "09:29",
+    "departure": null,
+    "pool": true,
+    "reported": false,
+    "kind": "short"
+  },
+  "daysSinceStart": 703,
+  "totalGolfDays": 166,
+  "clubDaysNotCounted": 23,
+  "percentageGolfed": "23.6",
+  "clubVisitsWithoutGolf": {
+    "total": 23,
+    "eveningEvents": 7,
+    "eveningArrivals": 16,
+    "costing": {
+      "inCentralEstimateTrip": 17,
+      "washingtonAreaNotCosted": 5,
+      "highEstimateOnly": 1,
+      "notInACostedTrip": 0
+    },
+    "days": [
+      {
+        "date": "2026-09-18",
+        "location": "Washington, DC",
+        "venue": "Trump National Golf Club Washington DC",
+        "kind": "evening",
+        "arrival": "18:18"
+      },
+      {
+        "date": "2026-09-12",
+        "location": "Ireland",
+        "venue": "Trump International Golf Links and Hotel Ireland, Doonbeg",
+        "kind": "arrival",
+        "arrival": "10:00"
+      },
+      {
+        "date": "2026-09-04",
+        "location": "Bedminster, NJ",
+        "venue": "Trump National Golf Club Bedminster",
+        "kind": "arrival",
+        "arrival": "18:29"
+      },
+      {
+        "date": "2026-08-14",
+        "location": "Bedminster, NJ",
+        "venue": "Trump National Golf Club Bedminster",
+        "kind": "arrival",
+        "arrival": "17:17"
+      },
+      {
+        "date": "2026-08-07",
+        "location": "Bedminster, NJ",
+        "venue": "Trump National Golf Club Bedminster",
+        "kind": "arrival",
+        "arrival": "17:56"
+      },
+      {
+        "date": "2026-08-04",
+        "location": "Los Angeles, CA",
+        "venue": "Trump National Golf Club Los Angeles",
+        "kind": "evening",
+        "arrival": "20:06"
+      },
+      {
+        "date": "2026-07-31",
+        "location": "Bedminster, NJ",
+        "venue": "Trump National Golf Club Bedminster",
+        "kind": "arrival",
+        "arrival": "17:05"
+      },
+      {
+        "date": "2026-07-17",
+        "location": "Bedminster, NJ",
+        "venue": "Trump National Golf Club Bedminster",
+        "kind": "arrival",
+        "arrival": "19:15"
+      },
+      {
+        "date": "2026-06-05",
+        "location": "Bedminster, NJ",
+        "venue": "Trump National Golf Club Bedminster",
+        "kind": "arrival",
+        "arrival": "21:00"
+      },
+      {
+        "date": "2026-05-08",
+        "location": "Washington, DC",
+        "venue": "Trump National Golf Club Washington DC",
+        "kind": "evening",
+        "arrival": "19:06"
+      },
+      {
+        "date": "2025-12-28",
+        "location": "West Palm Beach, FL",
+        "venue": "Trump International Golf Club West Palm Beach",
+        "kind": "evening",
+        "arrival": "18:23"
+      },
+      {
+        "date": "2025-09-12",
+        "location": "Bedminster, NJ",
+        "venue": "Trump National Golf Club Bedminster",
+        "kind": "arrival",
+        "arrival": "22:17"
+      },
+      {
+        "date": "2025-08-01",
+        "location": "Bedminster, NJ",
+        "venue": "Trump National Golf Club Bedminster",
+        "kind": "arrival",
+        "arrival": "18:23"
+      },
+      {
+        "date": "2025-07-25",
+        "location": "Scotland",
+        "venue": "Trump Turnberry, Girvan, Scotland",
+        "kind": "arrival",
+        "arrival": "16:34"
+      },
+      {
+        "date": "2025-07-11",
+        "location": "Bedminster, NJ",
+        "venue": "Trump National Golf Club Bedminster",
+        "kind": "arrival",
+        "arrival": "21:05"
+      },
+      {
+        "date": "2025-06-20",
+        "location": "Bedminster, NJ",
+        "venue": "Trump National Golf Club Bedminster",
+        "kind": "arrival",
+        "arrival": "15:51"
+      },
+      {
+        "date": "2025-06-06",
+        "location": "Bedminster, NJ",
+        "venue": "Trump National Golf Club Bedminster",
+        "kind": "arrival",
+        "arrival": "18:26"
+      },
+      {
+        "date": "2025-05-23",
+        "location": "Bedminster, NJ",
+        "venue": "Trump National Golf Club Bedminster",
+        "kind": "arrival",
+        "arrival": "16:30"
+      },
+      {
+        "date": "2025-05-22",
+        "location": "Washington, DC",
+        "venue": "Trump National Golf Club Washington DC",
+        "kind": "evening",
+        "arrival": "18:55"
+      },
+      {
+        "date": "2025-05-05",
+        "location": "Washington, DC",
+        "venue": "Trump National Golf Club Washington DC",
+        "kind": "evening",
+        "arrival": "19:10"
+      },
+      {
+        "date": "2025-04-26",
+        "location": "Bedminster, NJ",
+        "venue": "Trump National Golf Club Bedminster",
+        "kind": "arrival",
+        "arrival": "17:40"
+      },
+      {
+        "date": "2025-04-24",
+        "location": "Washington, DC",
+        "venue": "Trump National Golf Club Washington DC",
+        "kind": "evening",
+        "arrival": "19:25"
+      },
+      {
+        "date": "2025-03-21",
+        "location": "Bedminster, NJ",
+        "venue": "Trump National Golf Club Bedminster",
+        "kind": "arrival",
+        "arrival": "18:30"
+      }
+    ]
+  },
+  "daysAtClub": 189,
+  "percentageAtClub": "26.9",
+  "estimatedTotalCost": 150000000,
+  "costRange": {
+    "low": 100000000,
+    "central": 150000000,
+    "high": 190000000
+  },
+  "costDollarYear": 2017,
+  "costInflationNote": "Multiply by about 1.38 for October 2026 prices (CPI-U).",
+  "costByDestination": {
+    "FL": {
+      "label": "Florida (Mar-a-Lago)",
+      "trips": 32,
+      "days": 133,
+      "golfDays": 77,
+      "cost": {
+        "low": 97398857.14285713,
+        "central": 117647500,
+        "high": 140041142.85714287
+      }
+    },
+    "NJ": {
+      "label": "Bedminster, NJ",
+      "trips": 15,
+      "days": 44,
+      "golfDays": 29,
+      "cost": {
+        "low": 513239.05000000005,
+        "central": 16500000,
+        "high": 18085052.123552125
+      }
+    },
+    "DC": {
+      "label": "Washington area",
+      "trips": 55,
+      "days": 55,
+      "golfDays": 55,
+      "cost": {
+        "low": 0,
+        "central": 0,
+        "high": 0
+      }
+    },
+    "SCOTLAND": {
+      "label": "Scotland",
+      "trips": 1,
+      "days": 5,
+      "golfDays": 4,
+      "cost": {
+        "low": 2366535.7142857146,
+        "central": 7278972.007722007,
+        "high": 11459459.459459458
+      }
+    },
+    "IRELAND": {
+      "label": "Ireland",
+      "trips": 1,
+      "days": 3,
+      "golfDays": 1,
+      "cost": {
+        "low": 0,
+        "central": 7306180.501930502,
+        "high": 12192864.864864865
+      }
+    },
+    "WEST": {
+      "label": "West Coast",
+      "trips": 0,
+      "days": 0,
+      "golfDays": 0,
+      "cost": {
+        "low": 0,
+        "central": 0,
+        "high": 8159135.135135135
+      }
+    }
+  },
+  "costSinceDecember2025": {
+    "cost": 77281680.5019305,
+    "trips": 23
+  },
+  "costTripsWithOfficialBusiness": {
+    "cost": 119905902.50965251,
+    "trips": 36
+  },
+  "golfDaysByLocation": {
+    "West Palm Beach, FL": 71,
+    "Washington, DC": 55,
+    "Bedminster, NJ": 29,
+    "Scotland": 4,
+    "Doral, FL": 3,
+    "Jupiter, FL": 3,
+    "Ireland": 1
+  },
+  "golfDaysByEvidence": {
+    "reported": 31,
+    "daytime": 100,
+    "stay": 30,
+    "short": 5,
+    "arrival": 16,
+    "evening": 7
+  },
+  "clubHours": {
+    "visits": 127,
+    "totalHours": 705,
+    "medianHours": 5.6,
+    "medianArrival": "09:31"
+  },
+  "weekends": {
+    "weekendGolfDays": 138,
+    "weekendDays": 200,
+    "weekendDaysGolfed": 138,
+    "weekends": 100,
+    "weekendsGolfed": 85
+  },
+  "recentGolfDays": [
+    {
+      "date": "2026-12-23",
+      "location": "West Palm Beach, FL",
+      "type": "golf",
+      "source": "https://rollcall.com/factbase/trump/topic/calendar",
+      "evidence": "short",
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:29",
+      "departure": null
+    },
+    {
+      "date": "2026-12-20",
+      "location": "West Palm Beach, FL",
+      "type": "golf",
+      "source": "https://rollcall.com/factbase/trump/topic/calendar",
+      "evidence": "daytime",
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:20",
+      "departure": "20:53"
+    },
+    {
+      "date": "2026-12-19",
+      "location": "West Palm Beach, FL",
+      "type": "golf",
+      "source": "https://rollcall.com/factbase/trump/topic/calendar",
+      "evidence": "daytime",
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:19",
+      "departure": "15:47"
+    },
+    {
+      "date": "2026-12-16",
+      "location": "West Palm Beach, FL",
+      "type": "golf",
+      "source": "https://rollcall.com/factbase/trump/topic/calendar",
+      "evidence": "daytime",
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:14",
+      "departure": "14:05"
+    },
+    {
+      "date": "2026-12-13",
+      "location": "West Palm Beach, FL",
+      "type": "golf",
+      "source": "https://rollcall.com/factbase/trump/topic/calendar",
+      "evidence": "daytime",
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "08:46",
+      "departure": "13:57"
+    },
+    {
+      "date": "2026-12-05",
+      "location": "Washington, DC",
+      "type": "golf",
+      "source": "https://rollcall.com/factbase/trump/topic/calendar",
+      "evidence": "daytime",
+      "venue": "Trump National Golf Club Washington DC",
+      "arrival": "11:09",
+      "departure": "16:45"
+    },
+    {
+      "date": "2026-11-29",
+      "location": "West Palm Beach, FL",
+      "type": "golf",
+      "source": "https://rollcall.com/factbase/trump/topic/calendar",
+      "evidence": "reported",
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "08:21",
+      "departure": "12:16"
+    },
+    {
+      "date": "2026-11-28",
+      "location": "West Palm Beach, FL",
+      "type": "golf",
+      "source": "https://rollcall.com/factbase/trump/topic/calendar",
+      "evidence": "daytime",
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:08",
+      "departure": "13:54"
+    },
+    {
+      "date": "2026-11-27",
+      "location": "West Palm Beach, FL",
+      "type": "golf",
+      "source": "https://rollcall.com/factbase/trump/topic/calendar",
+      "evidence": "daytime",
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:23",
+      "departure": "15:14"
+    },
+    {
+      "date": "2026-11-26",
+      "location": "West Palm Beach, FL",
+      "type": "golf",
+      "source": "https://rollcall.com/factbase/trump/topic/calendar",
+      "evidence": "daytime",
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:01",
+      "departure": "13:36"
+    }
+  ],
+  "metadata": {
+    "dataVersion": "3.0",
+    "lastUpdated": "2026-12-23T21:45:30.000Z",
+    "attribution": "Is Trump Golfing Today?",
+    "website": "https://istrumpgolfing.today",
+    "methodology": "https://istrumpgolfing.today/about/"
+  }
+}

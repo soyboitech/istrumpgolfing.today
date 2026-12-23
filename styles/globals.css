@@ -1,0 +1,109 @@
+:root {
+  /* Colors */
+  --color-primary-orange: #ff7a1a;
+  --color-primary-orange-dark: #fb923c;
+  --color-bg-black: #0a0a0a;
+  --color-bg-dark: #0d0d0d;
+  --color-bg-card: #111111;
+  --color-text-white: #fafafa;
+  --color-text-gray: #a0a0a0;
+  --color-text-muted: #888888;
+  --color-text-faint: #666666;
+  --color-border: #1f1f1f;
+  --color-border-soft: #1a1a1a;
+
+  /* Status Colors */
+  --color-status-yes: #ff7a1a;
+  --color-status-no: #4a4a4a;
+  --color-status-live: #22c55e;
+
+  /* Radius & shadow */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+  --shadow-card: 0 4px 6px -1px rgba(0, 0, 0, 0.5), 0 2px 4px -1px rgba(0, 0, 0, 0.3);
+
+  /* Spacing scale (4-pt) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-8: 3rem;
+  --space-10: 4rem;
+
+  /* Type scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.85rem;
+  --text-base: 1rem;
+  --text-lg: 1.1rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 2rem;
+
+  /* Z-index map. Modal sits above nav so a dialog can never be obscured by
+   * the sticky header, regardless of paint order. */
+  --z-nav: 1000;
+  --z-mobile-menu: 1001;
+  --z-nav-toggle: 1002;
+  --z-modal: 2000;
+  --z-modal-content: 2001;
+
+  /* Font fallbacks used until next/font CSS is applied via .appFontWrapper */
+  --font-inter: system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-merriweather: Georgia, "Times New Roman", serif;
+  --font-mono: ui-monospace, "JetBrains Mono", Menlo, Consolas, monospace;
+}
+
+html, body {
+  font-family: var(--font-inter);
+  color: var(--color-text-white);
+  background-color: var(--color-bg-black);
+  background-image: radial-gradient(circle at 50% 0%, #1a0e00 0%, #050505 70%);
+  background-attachment: fixed;
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeSpeed;
+}
+
+.appFontWrapper {
+  font-family: var(--font-inter);
+}
+
+h1, h2, h3 {
+  font-family: var(--font-merriweather);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Screen reader only - visually hidden but accessible */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Respect reduced-motion preference */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

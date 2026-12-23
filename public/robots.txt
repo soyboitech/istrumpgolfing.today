@@ -1,0 +1,26 @@
+# Allow all crawlers
+# Note: /embed/ and /embed/widget/ are NOT disallowed here — both pages set
+# `<meta name="robots" content="noindex, nofollow">` instead. Crawlers must
+# fetch the page to see the noindex directive; a robots.txt Disallow would
+# prevent that and could cause /embed/ to be indexed without context based
+# on external links alone.
+User-agent: *
+Allow: /
+Disallow: /stats.json
+Disallow: /_next/
+
+# Googlebot
+User-agent: Googlebot
+Allow: /
+Disallow: /stats.json
+Disallow: /_next/
+
+# Bingbot
+User-agent: bingbot
+Allow: /
+Disallow: /stats.json
+Disallow: /_next/
+Crawl-delay: 1
+
+# Sitemaps
+Sitemap: https://istrumpgolfing.today/sitemap.xml

@@ -1,0 +1,96 @@
+name: Auto-update golf data
+
+on:
+  schedule:
+    - cron: '*/45 * * * *'   # at :00 and :45 each hour (UTC; GitHub often runs it late or skips)
+  workflow_dispatch:         # manual button in Actions tab
+
+permissions:
+  contents: write            # required for the commit/push step
+
+concurrency:
+  group: auto-update
+  cancel-in-progress: false  # don't kill a half-done commit/push
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+
+      - run: npm install
+
+      # One timestamp for the whole run, so the sync, the stats and the social
+      # post agree on "today" (Eastern Time) even if the run crosses midnight.
+      - name: Set run time
+        run: |
+          echo "RUN_AT=$(date -u +%Y-%m-%dT%H:%M:%SZ)" >> "$GITHUB_ENV"
+          echo "RUN_DATE_ET=$(TZ=America/New_York date +%Y-%m-%d)" >> "$GITHUB_ENV"
+
+      - name: Fetch calendar from Factbase
+        run: bash scripts/fetch-calendar.sh
+
+      - name: Sync golf dates
+        id: sync
+        run: npx tsx scripts/sync-golf-dates.ts
+
+      - name: Generate stats
+        run: npx tsx scripts/generate-stats.ts
+
+      # Stop before committing or posting if the new data fails a data check:
+      # each label matches the club the calendar logs that day, the
+      # corrections log agrees with golf-events.json, and the trips cover
+      # every day away. A day added by hand whose label disagrees with the
+      # club the calendar now logs stops every run until the label is fixed.
+      - name: Check the data
+        run: npx vitest run tests/dataIntegrity.test.ts
+
+      - name: Commit & push if data changed
+        run: |
+          git config user.email "mail@istrumpgolfing.today"
+          git config user.name "auto-update"
+          if git diff --quiet data/golf-events.json data/trips.json data/corrections.json public/stats.json; then
+            echo "No new data, skipping commit"
+            exit 0
+          fi
+          git add data/calendar-summary.json data/golf-events.json data/trips.json data/corrections.json public/stats.json
+          git commit -m "Auto-update golf data ($RUN_DATE_ET)
+
+          - Synced from Factbase calendar
+          - Golf days: ${{ steps.sync.outputs.added || 0 }} added, ${{ steps.sync.outputs.removed || 0 }} removed, ${{ steps.sync.outputs.relabelled || 0 }} relabelled"
+          git push
+
+      - name: Post to social
+        if: success()
+        env:
+          BLUESKY_HANDLE: ${{ secrets.BLUESKY_HANDLE }}
+          BLUESKY_PASSWORD: ${{ secrets.BLUESKY_PASSWORD }}
+          TWITTER_API_KEY: ${{ secrets.TWITTER_API_KEY }}
+          TWITTER_API_SECRET: ${{ secrets.TWITTER_API_SECRET }}
+          TWITTER_ACCESS_TOKEN: ${{ secrets.TWITTER_ACCESS_TOKEN }}
+          TWITTER_ACCESS_TOKEN_SECRET: ${{ secrets.TWITTER_ACCESS_TOKEN_SECRET }}
+        run: npx tsx scripts/post-social.ts || echo "Social post skipped or failed"
+        
+      - name: Commit social-post dedup state
+        if: success()
+        run: |
+          files=()
+          [ -f .last-social-post-bluesky ] && files+=(.last-social-post-bluesky)
+          [ -f .last-social-post-twitter ] && files+=(.last-social-post-twitter)
+          if [ ${#files[@]} -eq 0 ]; then
+            echo "No dedup state files written this run"
+            exit 0
+          fi
+          git add "${files[@]}"
+          if git diff --cached --quiet; then
+            echo "Dedup state unchanged"
+            exit 0
+          fi
+          git commit -m "Update social-post dedup state"
+          git push

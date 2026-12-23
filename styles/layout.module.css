@@ -1,0 +1,36 @@
+/* styles/layout.module.css
+ * Page shell styles shared across every route. */
+
+.container {
+  min-height: 100vh;
+  padding-bottom: 2rem;
+}
+
+.main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px;
+  padding-top: 112px;
+}
+
+.pageTitle {
+  font-family: var(--font-merriweather);
+  color: var(--color-primary-orange);
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+@media (max-width: 768px) {
+  .main {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .main {
+    padding-top: 100px;
+  }
+}

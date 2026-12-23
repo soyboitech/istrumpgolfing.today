@@ -1,0 +1,306 @@
+/* styles/Home.module.css
+ * Home-page surfaces still managed here: status pulse, transparency notice,
+ * stat-popup body, "Cost of Leisure" context section, share buttons, and the
+ * section eyebrow. Hero, stats grid, and comparison strip live in their own
+ * modules now (hero.module.css, statsGrid.module.css, comparisonStrip.module.css). */
+
+/* --- Status pulse (used by components/StatusPulse.tsx) --- */
+.statusPulse {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  position: relative;
+  box-shadow: 0 0 8px currentColor;
+  flex-shrink: 0;
+}
+
+.statusPulse::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background-color: currentColor;
+  opacity: 0.4;
+  transform: scale(1);
+  will-change: transform, opacity;
+  animation: pulseRing 2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.statusPulseYes {
+  background-color: var(--color-primary-orange);
+  color: var(--color-primary-orange);
+}
+
+.statusPulseNo {
+  background-color: #ef4444;
+  color: #ef4444;
+}
+
+/* --- Section eyebrow (small uppercase title above the stats strip) --- */
+.sectionEyebrow {
+  font-family: var(--font-inter);
+  font-size: 12px;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  font-weight: 600;
+  margin: 0 0 16px;
+}
+
+/* --- Transparency notice --- */
+.transparencyNotice {
+  max-width: 720px;
+  margin: 0 auto 2.5rem;
+  padding: 0.85rem 1.2rem;
+  background: rgba(255, 122, 26, 0.06);
+  border: 1px solid rgba(255, 122, 26, 0.18);
+  border-radius: var(--radius-lg);
+  font-size: 0.82rem;
+  color: var(--color-text-gray);
+  line-height: 1.6;
+  text-align: center;
+}
+
+.transparencyNotice strong {
+  color: var(--color-primary-orange);
+  font-weight: 600;
+}
+
+.transparencyNotice a {
+  color: var(--color-primary-orange);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.transparencyNotice a:hover {
+  color: var(--color-text-white);
+}
+
+.transparencyLink {
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+/* --- Stat Popup Content (used by StatPopupBody.tsx) --- */
+.popupList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.popupRow {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.popupRowHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-size: 0.9rem;
+}
+
+.popupRowLabel {
+  color: var(--color-text-white);
+  font-weight: 500;
+}
+
+.popupRowValue {
+  color: var(--color-primary-orange);
+  font-weight: 700;
+  white-space: nowrap;
+  margin-left: 0.5rem;
+}
+
+.popupBar {
+  width: 100%;
+  height: 6px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.popupBarFill {
+  height: 100%;
+  background: var(--color-primary-orange);
+  border-radius: 3px;
+  transition: width 0.4s ease-out;
+}
+
+.popupTotal {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding-top: 0.75rem;
+  margin-top: 0.25rem;
+  border-top: 1px solid var(--color-border);
+  font-size: 0.95rem;
+}
+
+.popupTotalLabel {
+  color: var(--color-text-white);
+  font-weight: 700;
+}
+
+.popupTotalValue {
+  color: var(--color-primary-orange);
+  font-weight: 700;
+}
+
+.popupCostDetail {
+  font-size: 0.75rem;
+  color: var(--color-text-gray);
+  opacity: 0.7;
+}
+
+.popupLiveTag {
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  color: var(--color-primary-orange);
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.popupLink {
+  display: block;
+  text-align: center;
+  margin-top: 1rem;
+  color: var(--color-primary-orange);
+  font-size: 0.85rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.popupLink:hover {
+  color: var(--color-text-white);
+}
+
+/* --- Context section (home-only "Cost of Leisure") --- */
+.contextTitle {
+  font-family: var(--font-merriweather);
+  color: var(--color-primary-orange);
+  margin-top: 0;
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+}
+
+.contextText {
+  color: var(--color-text-gray);
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+.contextText strong {
+  color: var(--color-text-white);
+}
+
+.contextLink {
+  color: var(--color-primary-orange);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.contextLink:hover {
+  color: var(--color-text-white);
+}
+
+/* --- Share buttons --- */
+.shareButtons {
+  text-align: center;
+  margin-bottom: 3rem;
+  padding: 0 1rem;
+}
+
+.shareText {
+  font-size: 0.9rem;
+  color: var(--color-text-gray);
+  margin-bottom: 0.8rem;
+  font-family: var(--font-merriweather);
+}
+
+.shareButtonGroup {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.shareButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  color: var(--color-text-white);
+  padding: 8px 14px;
+  border-radius: var(--radius-full);
+  font-size: 0.8rem;
+  font-weight: 500;
+  transition: all 0.2s;
+  text-decoration: none;
+  line-height: 1;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* Primary share CTA — Copy as image button. Brand-orange so it reads as the
+ * top-of-funnel action; sibling network buttons stay secondary. */
+.shareButtonPrimary {
+  background: var(--color-primary-orange);
+  border-color: var(--color-primary-orange);
+  color: #000;
+  font-weight: 600;
+}
+
+.shareButtonPrimary[data-status='copied'],
+.shareButtonPrimary[data-status='downloaded'] {
+  background: #22c55e;
+  border-color: #22c55e;
+}
+
+.shareButtonPrimary[data-status='error'] {
+  background: #ef4444;
+  border-color: #ef4444;
+  color: #fff;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .shareButton:hover {
+    border-color: var(--color-primary-orange);
+    color: var(--color-primary-orange);
+    background: rgba(255, 122, 26, 0.05);
+    transform: translateY(-2px);
+  }
+
+  .shareButtonPrimary:hover {
+    /* Override the secondary-hover rule: keep the orange fill, just lift. */
+    background: var(--color-primary-orange);
+    border-color: var(--color-primary-orange);
+    color: #000;
+  }
+
+  .shareButtonPrimary[data-status='copied']:hover,
+  .shareButtonPrimary[data-status='downloaded']:hover {
+    background: #22c55e;
+    border-color: #22c55e;
+    color: #000;
+  }
+}
+
+/* --- Animations --- */
+@keyframes pulseRing {
+  0% {
+    transform: scale(1);
+    opacity: 0.4;
+  }
+  70% {
+    transform: scale(2.6);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(2.6);
+    opacity: 0;
+  }
+}

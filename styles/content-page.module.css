@@ -1,0 +1,159 @@
+/* styles/content-page.module.css
+ * Shared styles for content pages (about, comparison, cost-breakdown, embed).
+ * Also used by the home page for the "Cost of Leisure" section card. */
+
+.sectionCard {
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  margin-bottom: 2rem;
+  text-align: left;
+}
+
+.sectionTitle {
+  font-family: var(--font-merriweather);
+  color: var(--color-primary-orange);
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  font-size: 1.4rem;
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: 0.5rem;
+}
+
+.sectionSubtitle {
+  font-family: var(--font-merriweather);
+  color: var(--color-primary-orange);
+  margin-top: 1.5rem;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.textBlock {
+  color: var(--color-text-gray);
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+  font-size: 1rem;
+}
+
+.textBlock strong {
+  color: var(--color-text-white);
+}
+
+.textBlock a {
+  color: var(--color-primary-orange);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.textBlock a:hover {
+  color: var(--color-text-white);
+}
+
+.tableContainer {
+  overflow-x: auto;
+  margin-bottom: 2rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+}
+
+.dataTable {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--color-bg-dark);
+  text-align: left;
+}
+
+.dataTable th, .dataTable td {
+  padding: 1rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.dataTable th {
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--color-primary-orange);
+  font-family: var(--font-merriweather);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.dataTable td {
+  color: var(--color-text-gray);
+}
+
+.dataTable tr:last-child td {
+  border-bottom: none;
+}
+
+.dataTable tr:hover td {
+  background: rgba(255, 255, 255, 0.02);
+  color: var(--color-text-white);
+}
+
+.liveDataRow {
+  background: rgba(255, 165, 0, 0.15);
+  border-left: 4px solid var(--color-primary-orange);
+}
+
+.liveBadge {
+  font-size: 0.7em;
+  text-transform: uppercase;
+  color: var(--color-primary-orange);
+  margin-left: 0.5em;
+}
+
+.tableTotalRow {
+  font-weight: bold;
+  border-top: 2px solid var(--color-primary-orange);
+}
+
+.noteText {
+  font-style: italic;
+  font-size: 0.9rem;
+}
+
+.contentList {
+  list-style-type: none;
+  padding: 0;
+  margin: 0 0 1.5rem 0;
+}
+
+.contentList li {
+  position: relative;
+  padding-left: 1.5rem;
+  margin-bottom: 0.8rem;
+  color: var(--color-text-gray);
+  line-height: 1.6;
+}
+
+.contentList li::before {
+  content: "\2022";
+  color: var(--color-primary-orange);
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.orangeLink {
+  color: var(--color-primary-orange);
+}
+
+/* Cost tables: amounts line up, and secondary text in a cell is smaller. */
+.numberCell {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.cellNote {
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.tableCaption {
+  caption-side: top;
+  text-align: left;
+  padding: 0.75rem 1rem;
+  color: var(--color-text-gray);
+  font-size: 0.9rem;
+}

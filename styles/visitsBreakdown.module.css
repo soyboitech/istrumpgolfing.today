@@ -1,0 +1,246 @@
+/* styles/visitsBreakdown.module.css
+ * Visits-by-source breakdown rendered inside the days-stat modal. Mirrors
+ * the breakdown.jsx mock — combined headline, split bar (confirmed golf vs
+ * club presence only), per-location rows with the same split, methodology
+ * footer. */
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  font-family: var(--font-inter);
+}
+
+/* --- Headline card --- */
+.headlineCard {
+  background: var(--color-bg-black);
+  border: 1px solid var(--color-border-soft);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.headlineRow {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.headlineNumber {
+  font-size: 56px;
+  font-weight: 900;
+  line-height: 0.9;
+  letter-spacing: -2px;
+  color: var(--color-text-white);
+}
+
+.headlineLabel {
+  font-size: 14px;
+  color: var(--color-text-muted);
+}
+
+/* --- Stacked bar (used in headline + per-location rows) --- */
+.bar {
+  display: flex;
+  height: 10px;
+  border-radius: 5px;
+  overflow: hidden;
+  background: var(--color-border-soft);
+}
+
+.barConfirmed {
+  background: var(--color-primary-orange);
+  min-width: 0;
+}
+
+.barPresence {
+  background: #3a2a18;
+  min-width: 0;
+}
+
+.legend {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px;
+  font-size: 13px;
+  color: #cfcfcf;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.legendItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.legendItem strong {
+  color: var(--color-text-white);
+  font-weight: 700;
+}
+
+.legendSwatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.legendSwatchConfirmed {
+  background: var(--color-primary-orange);
+}
+
+.legendSwatchPresence {
+  background: #3a2a18;
+}
+
+/* Summary line under the evidence legend: how many counted days have strong
+ * evidence (golf reported or a logged daytime visit). */
+.dateSplit {
+  margin: 14px 0 0;
+  padding-top: 12px;
+  border-top: 1px dashed var(--color-border-soft);
+  font-size: 12px;
+  color: var(--color-text-muted);
+  line-height: 1.55;
+}
+
+.dateSplit strong {
+  color: var(--color-text-white);
+  font-weight: 600;
+}
+
+/* --- Per-location section --- */
+.sectionTitle {
+  font-family: var(--font-inter);
+  font-size: 11px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  font-weight: 600;
+  margin: 4px 0 0;
+}
+
+.locList {
+  display: flex;
+  flex-direction: column;
+}
+
+.locRow {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--color-border-soft);
+}
+
+.locRow:last-child {
+  border-bottom: none;
+}
+
+.locHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 8px;
+}
+
+.locName {
+  font-size: 14px;
+  color: var(--color-text-white);
+  font-weight: 500;
+}
+
+.locTotal {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  color: var(--color-text-white);
+  font-weight: 600;
+}
+
+.locFooter {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2px 12px;
+  margin-top: 6px;
+  font-size: 11px;
+  color: var(--color-text-muted);
+}
+
+/* --- Methodology footer --- */
+.methodology {
+  background: var(--color-bg-black);
+  border: 1px solid var(--color-border-soft);
+  border-radius: 8px;
+  padding: 14px;
+  font-size: 12px;
+  color: var(--color-text-muted);
+  line-height: 1.55;
+}
+
+.methodologyTitle {
+  color: #cfcfcf;
+  font-weight: 600;
+  margin-bottom: 6px;
+  font-size: 12px;
+}
+
+.methodologyText {
+  margin: 0;
+}
+
+.methodologyText strong {
+  color: var(--color-text-white);
+  font-weight: 600;
+}
+
+.methodologyAccent {
+  color: var(--color-primary-orange) !important;
+}
+
+.methodologyLink {
+  color: var(--color-primary-orange);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.methodologyLink:hover {
+  color: var(--color-text-white);
+}
+
+/* --- Evidence tiers (strongest first) --- */
+.tierReported {
+  background: var(--color-primary-orange);
+}
+
+.tierDaytime {
+  background: #fb923c;
+}
+
+.tierStay {
+  background: #fdba74;
+}
+
+.tierShort {
+  background: #7c5a3a;
+}
+
+.tierArrival,
+.tierEvening {
+  background: transparent;
+  box-shadow: inset 0 0 0 1.5px var(--color-primary-orange);
+}
+
+.tierBar {
+  min-width: 0;
+}
+
+.notCounted {
+  margin: 12px 0 0;
+  font-size: 12px;
+  color: var(--color-text-muted);
+  line-height: 1.55;
+}
+
+.notCounted strong {
+  color: var(--color-text-white);
+  font-weight: 600;
+}

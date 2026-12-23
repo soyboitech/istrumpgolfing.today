@@ -1,0 +1,47 @@
+name: Daily Cloudflare Pages rebuild
+
+# Why this exists:
+# Cloudflare Pages auto-rebuilds on every push to main, but on days nobody
+# pushes the deployed site goes stale — the OG image keeps yesterday's stats,
+# "days since last golf" stops incrementing, the build date freezes. This
+# pings a Cloudflare Pages Deploy Hook once a day so the static export gets
+# regenerated with fresh numbers.
+#
+# Setup (one-time):
+# 1. Cloudflare Pages dashboard → your project → Settings → Builds &
+#    deployments → Deploy hooks → Add deploy hook. Name it "daily-refresh",
+#    branch "main". Copy the URL.
+# 2. GitHub repo → Settings → Secrets and variables → Actions → New
+#    repository secret. Name: CLOUDFLARE_DEPLOY_HOOK. Value: paste the URL.
+# 3. Push this workflow. First run can be triggered manually under the
+#    Actions tab → "Daily Cloudflare Pages rebuild" → Run workflow.
+
+on:
+  schedule:
+    # 12:30 UTC = 7:30am ET / 4:30am PT. Early enough to land before US
+    # daytime traffic; late enough to clear any overnight `npm run sync`
+    # cadence that pushes new golf dates.
+    - cron: '30 12 * * *'
+  workflow_dispatch:
+
+jobs:
+  trigger:
+    runs-on: ubuntu-latest
+    steps:
+      - name: POST to Cloudflare Pages deploy hook
+        env:
+          DEPLOY_HOOK: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$DEPLOY_HOOK" ]; then
+            echo "::error::CLOUDFLARE_DEPLOY_HOOK secret is not set. See the comment block at the top of this workflow for setup."
+            exit 1
+          fi
+          # -f → fail (non-zero exit) on HTTP 4xx/5xx so a bad hook URL
+          # surfaces as a red workflow run instead of a silent miss.
+          # -sS → quiet progress, but still print errors.
+          # -w → append the HTTP status to the log so green runs are easy
+          #      to verify at a glance.
+          curl -fsSL -X POST "$DEPLOY_HOOK" \
+            -H "Content-Type: application/json" \
+            -d '{}' \
+            -w "\nHTTP %{http_code}\n"

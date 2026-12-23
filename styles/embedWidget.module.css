@@ -1,0 +1,95 @@
+/* styles/embedWidget.module.css
+ * Standalone widget rendered at /embed/widget/. Designed to fill its parent
+ * iframe completely, so the embedder controls dimensions via iframe attrs.
+ * Recommended host iframe: 360×220, but the layout flexes down to ~280×180
+ * and up to ~480×280 without breaking.
+ *
+ * The stats row holds four figures (golf days, club visits without golf,
+ * share of term, cost) and must stay on two lines: a third line overflows a
+ * 280×180 iframe. So at 340px wide or less the row is set a size smaller and
+ * " without golf" is dropped from the club-visit figure. */
+
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  min-height: 100vh;
+  padding: 16px 20px;
+  background: var(--color-bg-black);
+  background-image: radial-gradient(circle at 50% 0%, #1a0e00 0%, #050505 70%);
+  color: var(--color-text-white);
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+  font-family: var(--font-inter);
+}
+
+.card:hover .cta {
+  color: var(--color-primary-orange-dark);
+}
+
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.answer {
+  font-family: var(--font-merriweather);
+  font-size: clamp(48px, 14vw, 76px);
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -2px;
+  margin: 2px 0 10px;
+}
+
+.answerYes {
+  color: var(--color-primary-orange);
+}
+
+.answerNo {
+  color: var(--color-text-white);
+}
+
+.statsRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 8px;
+  font-size: 13px;
+  color: var(--color-text-gray);
+  margin-bottom: 10px;
+}
+
+.statsRow strong {
+  color: var(--color-text-white);
+  font-weight: 700;
+}
+
+.dot {
+  color: var(--color-text-faint);
+}
+
+@media (max-width: 340px) {
+  .statsRow {
+    font-size: 12px;
+  }
+  .wideOnly {
+    display: none;
+  }
+}
+
+.cta {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-primary-orange);
+  letter-spacing: 0.3px;
+  margin-top: auto;
+  padding-top: 8px;
+  border-top: 1px solid var(--color-border-soft);
+  transition: color 0.15s ease;
+}

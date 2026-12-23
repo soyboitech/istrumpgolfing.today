@@ -1,0 +1,57 @@
+{
+  "name": "is-trump-golfing",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "generate": "npx tsx scripts/generate-stats.ts && npx tsx scripts/generate-sitemap.ts && npx tsx scripts/generate-og.ts",
+    "sync": "npx tsx scripts/sync-golf-dates.ts",
+    "sync:preview": "npx tsx scripts/sync-golf-dates.ts --dry-run",
+    "analyze": "npx tsx scripts/analyze-rollcall.ts",
+    "fetch": "bash scripts/fetch-calendar.sh",
+    "build": "NEXT_TELEMETRY_DISABLED=1 npm run generate && NEXT_TELEMETRY_DISABLED=1 next build && next-image-export-optimizer",
+    "dev": "NEXT_TELEMETRY_DISABLED=1 npm run generate && NEXT_TELEMETRY_DISABLED=1 next dev",
+    "start": "next start",
+    "type-check": "tsc --noEmit",
+    "type-check:watch": "tsc --noEmit --watch",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,css,md}\"",
+    "format:check": "prettier --check \"**/*.{ts,tsx,js,jsx,json,css,md}\"",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.7",
+    "@types/react": "^18.2.45",
+    "@types/react-dom": "^18.2.18",
+    "eslint": "^9.0.0",
+    "eslint-config-next": "^16.1.6",
+    "eslint-config-prettier": "^9.1.0",
+    "prettier": "^3.2.5",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.3.3",
+    "vitest": "^4.1.8"
+  },
+  "dependencies": {
+    "@radix-ui/react-dialog": "^1.1.15",
+    "@resvg/resvg-js": "^2.6.2",
+    "next": "^16.1.6",
+    "next-image-export-optimizer": "^1.14.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "satori": "^0.63.2",
+    "tsx": "^4.7.1"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "browserslist": [
+    "chrome >= 90",
+    "edge >= 90",
+    "firefox >= 88",
+    "safari >= 14",
+    "ios >= 14",
+    "not dead",
+    "not op_mini all"
+  ]
+}

@@ -1,0 +1,114 @@
+/* styles/comparisonStrip.module.css
+ * Horizontal bar chart strip below the stats cards. */
+
+.strip {
+  background: var(--color-bg-dark);
+  border: 1px solid var(--color-border-soft);
+  border-radius: 16px;
+  padding: 20px 24px;
+  margin-bottom: 3rem;
+  font-family: var(--font-inter);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 12px;
+  gap: 12px;
+}
+
+.title {
+  font-family: var(--font-inter);
+  font-size: 11px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  font-weight: 600;
+  margin: 0;
+}
+
+.fullLink {
+  font-size: 11px;
+  color: #555;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.fullLink:hover {
+  color: var(--color-primary-orange);
+}
+
+.rows {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 220px 1fr 60px;
+  gap: 12px;
+  align-items: center;
+  padding: 7px 0;
+  font-size: 13px;
+  color: var(--color-text-gray);
+}
+
+.rowPrimary {
+  color: var(--color-text-white);
+  font-weight: 600;
+}
+
+.name {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.track {
+  height: 12px;
+  background: var(--color-border-soft);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  border-radius: 6px;
+  transition: width 0.4s ease-out;
+}
+
+.value {
+  font-family: var(--font-mono);
+  text-align: right;
+  font-size: 13px;
+}
+
+@media (max-width: 560px) {
+  .row {
+    grid-template-columns: 1fr 60px;
+    grid-template-rows: auto auto;
+    gap: 4px 12px;
+  }
+  .name {
+    grid-column: 1 / -1;
+    white-space: normal;
+  }
+  .track {
+    grid-column: 1;
+    grid-row: 2;
+  }
+  .value {
+    grid-column: 2;
+    grid-row: 2;
+  }
+}
+
+/* Under the bars: what each row counts (days at a club or rounds of golf). */
+.note {
+  margin: 10px 0 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--color-text-muted);
+}

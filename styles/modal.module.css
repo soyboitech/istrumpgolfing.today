@@ -1,0 +1,114 @@
+/* styles/modal.module.css */
+
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(5px);
+  z-index: var(--z-modal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal {
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  /* Width matches the breakdown.jsx mock (560) on tablet+, with a fixed
+   * 12px gutter on each side of small viewports — more predictable than
+   * a percentage which collapses awkwardly under 360px. */
+  width: min(560px, calc(100vw - 24px));
+  /* Modern centering: position: fixed with inset + margin: auto centers
+   * without a transform, so the open/close animations don't have to
+   * re-apply translate(-50%, -50%) on every keyframe. */
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  height: fit-content;
+  /* Tall popovers (e.g. 4-location breakdown + methodology footer) can
+   * exceed the viewport on phones in landscape — let the modal scroll
+   * internally instead of overflowing the page. */
+  max-height: calc(100vh - 32px);
+  overflow-y: auto;
+  z-index: var(--z-modal-content);
+  box-shadow: var(--shadow-card);
+}
+
+@media (max-width: 480px) {
+  .modal {
+    padding: 1.25rem 1rem;
+  }
+}
+
+.modalOverlay[data-state='open'] {
+  animation: modalOverlayIn 160ms ease-out;
+}
+
+.modalOverlay[data-state='closed'] {
+  animation: modalOverlayOut 120ms ease-in;
+}
+
+.modal[data-state='open'] {
+  animation: modalIn 160ms ease-out;
+}
+
+.modal[data-state='closed'] {
+  animation: modalOut 120ms ease-in;
+}
+
+@keyframes modalOverlayIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes modalOverlayOut {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+@keyframes modalIn {
+  from { opacity: 0; transform: scale(0.96); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes modalOut {
+  from { opacity: 1; transform: scale(1); }
+  to { opacity: 0; transform: scale(0.96); }
+}
+
+.modalTitle {
+  margin: 0 0 1rem 0;
+  color: var(--color-primary-orange);
+}
+
+.closeButton {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: none;
+  border: none;
+  color: var(--color-text-gray);
+  cursor: pointer;
+}
+
+.closeButton:hover {
+  color: var(--color-text-white);
+}
+
+.modalBody p {
+  margin: 0.5rem 0;
+}
+
+.sourceLinkContainer {
+  margin-top: 1rem;
+}
+
+.sourceButton {
+  display: inline-block;
+  margin-top: 1rem;
+  color: var(--color-primary-orange);
+  font-size: 0.9rem;
+  text-decoration: underline;
+}

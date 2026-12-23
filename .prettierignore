@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+public/files/nextImageExportOptimizer
+public/files/next-image-export-optimizer-hashes.json
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+*.tsbuildinfo

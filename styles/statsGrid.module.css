@@ -1,0 +1,178 @@
+/* styles/statsGrid.module.css
+ * Stats strip: primary visits card (with stacked bar + sparkline + delta) +
+ * Share of Term + Taxpayer Cost. Each card has a uppercase label, big number,
+ * an inline detail line, and a monospace source line.
+ *
+ * Layout: the primary card spans the full row and the other two sit side by
+ * side under it. The page column is at most 860px wide (layout.module.css),
+ * and the two big numbers ("23.4%", "~$140M") cannot shrink below their own
+ * width, so three cards in one row left the primary card about 200px. */
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 2rem;
+  font-family: var(--font-inter);
+}
+
+.card {
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  padding: 24px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  cursor: pointer;
+  font: inherit;
+  color: inherit;
+  width: 100%;
+  transition:
+    transform 0.2s,
+    border-color 0.2s;
+}
+
+.cardPrimary {
+  grid-column: 1 / -1;
+  background: linear-gradient(180deg, #121212 0%, #0f0f0f 100%);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .card:hover {
+    border-color: var(--color-primary-orange);
+    transform: translateY(-2px);
+  }
+}
+
+.card:focus-visible {
+  outline: 2px solid var(--color-primary-orange);
+  outline-offset: 2px;
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.label {
+  font-size: 11px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  font-weight: 600;
+}
+
+.delta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  color: var(--color-status-live);
+}
+
+.bigRow {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.bigNumber {
+  font-size: clamp(48px, 6.5vw, 72px);
+  font-weight: 900;
+  line-height: 0.9;
+  letter-spacing: -2px;
+  color: var(--color-text-white);
+  font-family: var(--font-inter);
+}
+
+.cardPrimary .bigNumber {
+  font-size: clamp(56px, 7.5vw, 88px);
+  letter-spacing: -3px;
+}
+
+.bigNumberOrange {
+  color: var(--color-primary-orange);
+}
+
+.denominator {
+  font-size: 14px;
+  color: var(--color-text-muted);
+}
+
+.detail {
+  font-size: 13px;
+  color: #cfcfcf;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.detailMuted {
+  color: var(--color-text-muted);
+}
+
+.strongWhite {
+  color: var(--color-text-white);
+  font-weight: 600;
+}
+
+.breakdown {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.stackedBar {
+  display: flex;
+  height: 6px;
+  border-radius: 3px;
+  overflow: hidden;
+  background: #1a1a1a;
+}
+
+.stackedSeg {
+  display: block;
+  height: 100%;
+}
+
+.legend {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--color-text-gray);
+  flex-wrap: wrap;
+}
+
+.legendItem {
+  white-space: nowrap;
+}
+
+.legendDot {
+  font-size: 8px;
+  vertical-align: middle;
+}
+
+.source {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: #555;
+  margin-top: auto;
+}
+
+@media (max-width: 560px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .cardPrimary {
+    grid-column: auto;
+  }
+  .legend {
+    flex-direction: column;
+    gap: 4px;
+  }
+}
