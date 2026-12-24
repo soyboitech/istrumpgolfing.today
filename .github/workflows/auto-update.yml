@@ -3,7 +3,7 @@ name: Auto-update golf data
 on:
   schedule:
     - cron: '17,47 * * * *'  # at :17 and :47 each hour, off GitHub's busiest minutes (it still often runs late or skips)
-  workflow_dispatch:         # manual button in Actions tab
+  workflow_dispatch:         # manual button in Actions tab, and cloudflare/update-timer.js
 
 permissions:
   contents: write            # required for the commit/push step
@@ -19,6 +19,10 @@ jobs:
       - uses: actions/checkout@v5
         with:
           fetch-depth: 1
+          # The latest main, not main as it was when this run was queued. A run
+          # that waited for another one would otherwise miss that run's
+          # "already posted" file and could post twice.
+          ref: main
 
       - uses: actions/setup-node@v5
         with:
@@ -55,7 +59,9 @@ jobs:
         run: |
           git config user.email "mail@istrumpgolfing.today"
           git config user.name "auto-update"
-          if git diff --quiet data/golf-events.json data/trips.json data/corrections.json public/stats.json; then
+          # stats.json gets a new "lastUpdated" on every run. Ignore that line, or
+          # every run would commit and use up a Cloudflare Pages build.
+          if git diff --quiet -I '"lastUpdated":' data/calendar-summary.json data/golf-events.json data/trips.json data/corrections.json public/stats.json; then
             echo "No new data, skipping commit"
             exit 0
           fi
