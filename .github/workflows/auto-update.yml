@@ -2,7 +2,7 @@ name: Auto-update golf data
 
 on:
   schedule:
-    - cron: '*/45 * * * *'   # at :00 and :45 each hour (UTC; GitHub often runs it late or skips)
+    - cron: '17,47 * * * *'  # at :17 and :47 each hour, off GitHub's busiest minutes (it still often runs late or skips)
   workflow_dispatch:         # manual button in Actions tab
 
 permissions:
