@@ -6,10 +6,10 @@
     "evidence": {
       "venue": "Trump International Golf Club West Palm Beach",
       "arrival": "09:14",
-      "departure": null,
-      "hours": null,
-      "visits": 0,
-      "kind": "short",
+      "departure": "14:48",
+      "hours": 5.6,
+      "visits": 1,
+      "kind": "daytime",
       "golfLogged": false,
       "pool": true,
       "scheduleTimes": false
