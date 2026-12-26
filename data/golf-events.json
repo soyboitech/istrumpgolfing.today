@@ -1,4 +1,36 @@
 {
+  "2026-12-25": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:10",
+      "departure": "11:27",
+      "hours": 2.3,
+      "visits": 1,
+      "kind": "short",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
+  "2026-12-24": {
+    "location": "West Palm Beach, FL",
+    "url": "https://rollcall.com/factbase/trump/topic/calendar",
+    "type": "golf",
+    "evidence": {
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:26",
+      "departure": "15:04",
+      "hours": 5.6,
+      "visits": 1,
+      "kind": "daytime",
+      "golfLogged": false,
+      "pool": true,
+      "scheduleTimes": false
+    }
+  },
   "2026-12-23": {
     "location": "West Palm Beach, FL",
     "url": "https://rollcall.com/factbase/trump/topic/calendar",
