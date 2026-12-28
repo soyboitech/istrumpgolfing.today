@@ -6,7 +6,7 @@
     "location": "West Palm Beach, FL",
     "venue": "Trump International Golf Club West Palm Beach",
     "arrival": "09:21",
-    "departure": "12:54",
+    "departure": "21:39",
     "pool": true,
     "reported": false,
     "kind": "daytime"
@@ -294,7 +294,7 @@
   },
   "clubHours": {
     "visits": 131,
-    "totalHours": 722,
+    "totalHours": 724,
     "medianHours": 5.6,
     "medianArrival": "09:30"
   },
@@ -314,7 +314,7 @@
       "evidence": "daytime",
       "venue": "Trump International Golf Club West Palm Beach",
       "arrival": "09:21",
-      "departure": "12:54"
+      "departure": "21:39"
     },
     {
       "date": "2026-12-26",
@@ -409,7 +409,7 @@
   ],
   "metadata": {
     "dataVersion": "3.0",
-    "lastUpdated": "2026-12-28T01:08:16.000Z",
+    "lastUpdated": "2026-12-28T03:08:10.000Z",
     "attribution": "Is Trump Golfing Today?",
     "website": "https://istrumpgolfing.today",
     "methodology": "https://istrumpgolfing.today/about/"
