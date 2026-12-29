@@ -1,9 +1,9 @@
 {
   "termStart": "2025-01-20",
-  "currentDate": "2026-12-28",
+  "currentDate": "2026-12-29",
   "isGolfingToday": false,
   "today": null,
-  "daysSinceStart": 708,
+  "daysSinceStart": 709,
   "totalGolfDays": 170,
   "clubDaysNotCounted": 23,
   "percentageGolfed": "24.0",
@@ -182,7 +182,7 @@
     ]
   },
   "daysAtClub": 193,
-  "percentageAtClub": "27.3",
+  "percentageAtClub": "27.2",
   "estimatedTotalCost": 150000000,
   "costRange": {
     "low": 100000000,
@@ -195,12 +195,12 @@
     "FL": {
       "label": "Florida (Mar-a-Lago)",
       "trips": 32,
-      "days": 138,
+      "days": 139,
       "golfDays": 81,
       "cost": {
         "low": 97398857.14285713,
-        "central": 119815000,
-        "high": 144886857.14285716
+        "central": 120248500,
+        "high": 145856000
       }
     },
     "NJ": {
@@ -260,11 +260,11 @@
     }
   },
   "costSinceDecember2025": {
-    "cost": 79449180.5019305,
+    "cost": 79882680.5019305,
     "trips": 23
   },
   "costTripsWithOfficialBusiness": {
-    "cost": 122073402.50965251,
+    "cost": 122506902.50965251,
     "trips": 36
   },
   "golfDaysByLocation": {
@@ -401,7 +401,7 @@
   ],
   "metadata": {
     "dataVersion": "3.0",
-    "lastUpdated": "2026-12-29T00:38:10.000Z",
+    "lastUpdated": "2026-12-29T05:08:14.000Z",
     "attribution": "Is Trump Golfing Today?",
     "website": "https://istrumpgolfing.today",
     "methodology": "https://istrumpgolfing.today/about/"
