@@ -1,12 +1,20 @@
 {
   "termStart": "2025-01-20",
   "currentDate": "2026-12-29",
-  "isGolfingToday": false,
-  "today": null,
+  "isGolfingToday": true,
+  "today": {
+    "location": "West Palm Beach, FL",
+    "venue": "Trump International Golf Club West Palm Beach",
+    "arrival": "09:21",
+    "departure": null,
+    "pool": true,
+    "reported": false,
+    "kind": "short"
+  },
   "daysSinceStart": 709,
-  "totalGolfDays": 170,
+  "totalGolfDays": 171,
   "clubDaysNotCounted": 23,
-  "percentageGolfed": "24.0",
+  "percentageGolfed": "24.1",
   "clubVisitsWithoutGolf": {
     "total": 23,
     "eveningEvents": 7,
@@ -181,8 +189,8 @@
       }
     ]
   },
-  "daysAtClub": 193,
-  "percentageAtClub": "27.2",
+  "daysAtClub": 194,
+  "percentageAtClub": "27.4",
   "estimatedTotalCost": 150000000,
   "costRange": {
     "low": 100000000,
@@ -196,7 +204,7 @@
       "label": "Florida (Mar-a-Lago)",
       "trips": 32,
       "days": 139,
-      "golfDays": 81,
+      "golfDays": 82,
       "cost": {
         "low": 97398857.14285713,
         "central": 120248500,
@@ -268,7 +276,7 @@
     "trips": 36
   },
   "golfDaysByLocation": {
-    "West Palm Beach, FL": 75,
+    "West Palm Beach, FL": 76,
     "Washington, DC": 55,
     "Bedminster, NJ": 29,
     "Scotland": 4,
@@ -280,7 +288,7 @@
     "reported": 31,
     "daytime": 103,
     "stay": 30,
-    "short": 6,
+    "short": 7,
     "arrival": 16,
     "evening": 7
   },
@@ -298,6 +306,16 @@
     "weekendsGolfed": 86
   },
   "recentGolfDays": [
+    {
+      "date": "2026-12-29",
+      "location": "West Palm Beach, FL",
+      "type": "golf",
+      "source": "https://rollcall.com/factbase/trump/topic/calendar",
+      "evidence": "short",
+      "venue": "Trump International Golf Club West Palm Beach",
+      "arrival": "09:21",
+      "departure": null
+    },
     {
       "date": "2026-12-27",
       "location": "West Palm Beach, FL",
@@ -387,21 +405,11 @@
       "venue": "Trump International Golf Club West Palm Beach",
       "arrival": "08:46",
       "departure": "13:57"
-    },
-    {
-      "date": "2026-12-05",
-      "location": "Washington, DC",
-      "type": "golf",
-      "source": "https://rollcall.com/factbase/trump/topic/calendar",
-      "evidence": "daytime",
-      "venue": "Trump National Golf Club Washington DC",
-      "arrival": "11:09",
-      "departure": "16:45"
     }
   ],
   "metadata": {
     "dataVersion": "3.0",
-    "lastUpdated": "2026-12-29T05:08:14.000Z",
+    "lastUpdated": "2026-12-29T17:38:16.000Z",
     "attribution": "Is Trump Golfing Today?",
     "website": "https://istrumpgolfing.today",
     "methodology": "https://istrumpgolfing.today/about/"
