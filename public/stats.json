@@ -1,17 +1,9 @@
 {
   "termStart": "2025-01-20",
-  "currentDate": "2026-12-30",
-  "isGolfingToday": true,
-  "today": {
-    "location": "West Palm Beach, FL",
-    "venue": "Trump International Golf Club West Palm Beach",
-    "arrival": "08:45",
-    "departure": "14:33",
-    "pool": true,
-    "reported": false,
-    "kind": "daytime"
-  },
-  "daysSinceStart": 710,
+  "currentDate": "2026-12-31",
+  "isGolfingToday": false,
+  "today": null,
+  "daysSinceStart": 711,
   "totalGolfDays": 172,
   "clubDaysNotCounted": 23,
   "percentageGolfed": "24.2",
@@ -190,12 +182,12 @@
     ]
   },
   "daysAtClub": 195,
-  "percentageAtClub": "27.5",
+  "percentageAtClub": "27.4",
   "estimatedTotalCost": 150000000,
   "costRange": {
     "low": 100000000,
     "central": 150000000,
-    "high": 195000000
+    "high": 200000000
   },
   "costDollarYear": 2017,
   "costInflationNote": "Multiply by about 1.38 for October 2026 prices (CPI-U).",
@@ -203,12 +195,12 @@
     "FL": {
       "label": "Florida (Mar-a-Lago)",
       "trips": 32,
-      "days": 140,
+      "days": 141,
       "golfDays": 83,
       "cost": {
         "low": 97398857.14285713,
-        "central": 120682000,
-        "high": 146825142.85714287
+        "central": 121115500,
+        "high": 147794285.71428573
       }
     },
     "NJ": {
@@ -268,11 +260,11 @@
     }
   },
   "costSinceDecember2025": {
-    "cost": 80316180.5019305,
+    "cost": 80749680.5019305,
     "trips": 23
   },
   "costTripsWithOfficialBusiness": {
-    "cost": 122940402.50965251,
+    "cost": 123373902.50965251,
     "trips": 36
   },
   "golfDaysByLocation": {
@@ -409,7 +401,7 @@
   ],
   "metadata": {
     "dataVersion": "3.0",
-    "lastUpdated": "2026-12-30T23:38:18.000Z",
+    "lastUpdated": "2026-12-31T05:08:18.000Z",
     "attribution": "Is Trump Golfing Today?",
     "website": "https://istrumpgolfing.today",
     "methodology": "https://istrumpgolfing.today/about/"
