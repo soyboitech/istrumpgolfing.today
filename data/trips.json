@@ -871,11 +871,11 @@
   {
     "region": "FL",
     "start": "2026-12-12",
-    "end": "2026-12-31",
+    "end": "2027-01-01",
     "departed": "2026-12-12",
-    "returned": "2026-12-31",
-    "days": 20,
-    "nights": 19,
+    "returned": "2027-01-01",
+    "days": 21,
+    "nights": 20,
     "ongoing": true,
     "golfDays": [
       "2026-12-13",
